@@ -291,6 +291,174 @@ h5 {
   font-size: 18px;
 }
 
+section.head .read {
+  position: relative;
+  top: 5%;
+}
+section.head .read .r-icon {
+  position: absolute;
+  width: 16%;
+  left: 4%;
+  top: 6%;
+}
+section.head .read .r-link {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  letter-spacing: 18px;
+  text-decoration: none;
+  font-weight: 500;
+  letter-spacing: 18px;
+}
+@media only screen and (max-width: 768px) {
+  section.head .read .r-link {
+    letter-spacing: 7px;
+  }
+}
+@media only screen and (max-width: 341px) {
+  section.head .read .r-link {
+    letter-spacing: 7px;
+  }
+}
+section.head .about {
+  position: relative;
+}
+section.head .about .a-icon {
+  position: absolute;
+  width: 20%;
+  right: 5%;
+  bottom: 32%;
+}
+section.head .about .a-link {
+  position: absolute;
+  top: 71%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  letter-spacing: 18px;
+  text-decoration: none;
+  font-weight: 500;
+  letter-spacing: 18px;
+}
+@media only screen and (max-width: 768px) {
+  section.head .about .a-link {
+    letter-spacing: 7px;
+  }
+}
+@media only screen and (max-width: 341px) {
+  section.head .about .a-link {
+    letter-spacing: 7px;
+  }
+}
+section.glo-sec .global {
+  position: relative;
+}
+section.glo-sec .global .g-icon {
+  position: absolute;
+  width: 16%;
+  left: 4%;
+  top: 6%;
+}
+section.glo-sec .global .g-text1 {
+  position: absolute;
+  top: 50%;
+  left: 2.8%;
+  color: #08086A;
+}
+section.glo-sec .global .g-text1 span {
+  font-weight: bold;
+}
+section.glo-sec .global .g-text2 {
+  position: absolute;
+  top: 77%;
+  transform: translate(2.5%, -50%);
+}
+section.glo-sec .global .g-text2 h2 {
+  line-height: 0.8;
+}
+section.glo-sec .global .g-text2 a {
+  text-decoration: none;
+  line-height: 0.8;
+  letter-spacing: 5px;
+}
+section.bt-sec .b-tenets {
+  position: relative;
+}
+section.bt-sec .b-tenets .bt-icon {
+  position: absolute;
+  width: 16%;
+  left: 4%;
+  top: 6%;
+}
+section.bt-sec .b-tenets .bt-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(50%, -50%);
+}
+section.bt-sec .b-tenets .bt-text a {
+  text-decoration: none;
+  line-height: 0.8;
+  letter-spacing: 5px;
+}
+section.brands-sec hr {
+  width: 50%;
+  border-radius: 20px;
+  border: none;
+  height: 8px;
+  background-color: #E6E6E6;
+}
+section.brands-sec .bntab {
+  position: relative;
+}
+section.brands-sec .bntab .p-icon {
+  position: absolute;
+  right: 10%;
+  top: 10%;
+}
+section.poof-sec .get {
+  position: relative;
+}
+section.poof-sec .get .p-icon {
+  position: absolute;
+  width: 16%;
+  left: 4%;
+  top: 6%;
+}
+section.poof-sec .get .p-link {
+  position: absolute;
+  top: 33%;
+  left: 33%;
+  transform: translate(-50%, -50%);
+  letter-spacing: 18px;
+  text-decoration: none;
+  font-weight: 500;
+  letter-spacing: 18px;
+}
+@media only screen and (max-width: 768px) {
+  section.poof-sec .get .p-link {
+    letter-spacing: 7px;
+  }
+}
+@media only screen and (max-width: 341px) {
+  section.poof-sec .get .p-link {
+    letter-spacing: 7px;
+  }
+}
+section.poof-sec .get .p-text1 {
+  position: absolute;
+  bottom: 21%;
+  left: 3.5%;
+}
+section.poof-sec .get .p-text1 span {
+  font-weight: bold;
+}
+section.poof-sec .get .p-text2 {
+  position: absolute;
+  bottom: 0;
+  left: 3%;
+}
+
 .h-100 {
   height: 100%;
 }
