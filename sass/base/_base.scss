@@ -26,11 +26,12 @@ a {
 }
 
 %header{
-  font-family: $ffh;
+  font-family: $ffh !important;
   font-weight: bold;
 }
 
 h1{
+  font-family: $ffh !important;
   @extend header;
   font-size: 48px;
   text-align: center;

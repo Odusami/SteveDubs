@@ -11,14 +11,16 @@
   }
 }
 
+@include do-font-face('NeueMachina-Regular', 'NeueMachina-Regular', '../../fonts/', 'otf', normal, normal);
+@include do-font-face('NeueMachina-Ultrabold', 'NeueMachina-Ultrabold', '../../fonts/', 'otf', bold, normal);
 @include do-font-face('Quicksand-Bold', 'Quicksand-Bold', '../../fonts/', 'otf', normal, normal);
 
-$chivo:     'Chivo', sans-serif;
-$quicksand: 'Quicksand-Bold', serif;
+$NeueMachina:     'NeueMachina-Regular', sans-serif;
+$NeueMachina-bold: 'QQuicksand-Bold', serif;
 
-$ffh        : $chivo;
+$ffh        : $NeueMachina;
 $ffh2       : $ffh;
-$ffb        : $ffh;
+$ffb        : $NeueMachina-bold;
 
 
 // Colors
