@@ -1,13 +1,21 @@
 @font-face {
+  font-family: "NeueMachina";
+  src: url(../fonts/NeueMachina-Regular.otf) format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: "NeueMachina";
+  src: url(../fonts/NeueMachina-Ultrabold.otf) format("truetype");
+  font-weight: 500;
+  font-style: bold;
+}
+@font-face {
   font-family: "Quicksand-Bold";
   src: url(../../fonts/Quicksand-Bold.otf) format("truetype");
   font-weight: normal;
   font-style: normal;
 }
-.mb-top {
-  margin-top: -70px;
-}
-
 html {
   font-family: sans-serif;
   -ms-text-size-adjust: 100%;
@@ -231,10 +239,12 @@ th {
 html,
 body {
   overflow-x: hidden;
+  font-family: "neuemachina";
 }
 
 body {
   background-color: #444;
+  font-family: "neuemachina";
 }
 
 main {
@@ -255,11 +265,12 @@ a:hover {
 }
 
 h2 {
-  font-family: "Chivo", sans-serif;
+  font-family: "neuemachina" !important;
   font-weight: bold;
 }
 
 h1 {
+  font-family: "neuemachina" !important;
   font-size: 48px;
   text-align: center;
 }
@@ -291,6 +302,88 @@ h5 {
   font-size: 18px;
 }
 
+section.about-pic .abt-me-img {
+  position: relative;
+  border-radius: 15px;
+}
+section.about-pic .abt-me-img .color-strip {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+section.about-brand {
+  margin-top: 20px;
+}
+section.about-brand .abt-brd {
+  background-color: #3300cc;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 15px;
+  padding: 15px;
+  color: #fff;
+}
+section.about-brand .abt-brd .brnd-txt {
+  font-size: 48px;
+  font-weight: 900;
+  line-height: 48px;
+}
+section.about-brand .abt-brd span {
+  font-weight: 700;
+}
+section.about-brand .abt-brd .brnd-img {
+  height: 100%;
+}
+section.about-text-sec {
+  color: #3300cc;
+  margin-top: 40px;
+}
+section.about-text-sec p {
+  font-size: 20px;
+  font-weight: 900px;
+}
+section.all-things .thing-txt {
+  font-size: 58px;
+  font-weight: 900;
+  color: #3300cc;
+  margin-bottom: 48px;
+}
+section.all-things .thing {
+  position: relative;
+}
+section.all-things .thing .all-img-1 {
+  position: relative;
+  top: 0%;
+  left: 0%;
+  z-index: 9;
+}
+section.all-things .thing .all-img-2 {
+  position: absolute;
+  top: -31px;
+  left: 17%;
+}
+section.all-things .thing .all-img-3 {
+  position: absolute;
+  top: -13%;
+  left: 33%;
+  z-index: 9;
+}
+section.all-things .thing .all-img-4 {
+  position: absolute;
+  bottom: 5%;
+  right: 82%;
+  z-index: 9;
+}
+section.footr {
+  color: #3300cc;
+  padding: 10px 0;
+  margin-top: 20px;
+}
+section.footr .home-link {
+  text-decoration: none;
+  color: #3300cc !important;
+  font-weight: 900;
+}
 section.head .read {
   position: relative;
   top: 5%;
@@ -311,16 +404,6 @@ section.head .read .r-link {
   font-weight: 500;
   letter-spacing: 18px;
 }
-@media only screen and (max-width: 768px) {
-  section.head .read .r-link {
-    letter-spacing: 7px;
-  }
-}
-@media only screen and (max-width: 341px) {
-  section.head .read .r-link {
-    letter-spacing: 7px;
-  }
-}
 section.head .about {
   position: relative;
 }
@@ -340,123 +423,20 @@ section.head .about .a-link {
   font-weight: 500;
   letter-spacing: 18px;
 }
-@media only screen and (max-width: 768px) {
-  section.head .about .a-link {
-    letter-spacing: 7px;
-  }
-}
-@media only screen and (max-width: 341px) {
-  section.head .about .a-link {
-    letter-spacing: 7px;
-  }
-}
-section.glo-sec .global {
-  position: relative;
-}
-section.glo-sec .global .g-icon {
-  position: absolute;
-  width: 16%;
-  left: 4%;
-  top: 6%;
-}
-section.glo-sec .global .g-text1 {
-  position: absolute;
-  top: 50%;
-  left: 2.8%;
-  color: #08086A;
-}
-section.glo-sec .global .g-text1 span {
-  font-weight: bold;
-}
-section.glo-sec .global .g-text2 {
-  position: absolute;
-  top: 77%;
-  transform: translate(2.5%, -50%);
-}
-section.glo-sec .global .g-text2 h2 {
-  line-height: 0.8;
-}
-section.glo-sec .global .g-text2 a {
-  text-decoration: none;
-  line-height: 0.8;
-  letter-spacing: 5px;
-}
-section.bt-sec .b-tenets {
-  position: relative;
-}
-section.bt-sec .b-tenets .bt-icon {
-  position: absolute;
-  width: 16%;
-  left: 4%;
-  top: 6%;
-}
-section.bt-sec .b-tenets .bt-text {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(50%, -50%);
-}
-section.bt-sec .b-tenets .bt-text a {
-  text-decoration: none;
-  line-height: 0.8;
-  letter-spacing: 5px;
-}
-section.brands-sec hr {
+section hr {
   width: 50%;
   border-radius: 20px;
   border: none;
   height: 8px;
   background-color: #E6E6E6;
 }
-section.brands-sec .bntab {
+section .bntab {
   position: relative;
 }
-section.brands-sec .bntab .p-icon {
-  position: absolute;
-  right: 10%;
-  top: 10%;
-}
-section.poof-sec .get {
-  position: relative;
-}
-section.poof-sec .get .p-icon {
-  position: absolute;
-  width: 16%;
-  left: 4%;
-  top: 6%;
-}
-section.poof-sec .get .p-link {
-  position: absolute;
-  top: 33%;
-  left: 33%;
-  transform: translate(-50%, -50%);
-  letter-spacing: 18px;
+section .bntab .home-link {
   text-decoration: none;
-  font-weight: 500;
-  letter-spacing: 18px;
-}
-@media only screen and (max-width: 768px) {
-  section.poof-sec .get .p-link {
-    letter-spacing: 7px;
-  }
-}
-@media only screen and (max-width: 341px) {
-  section.poof-sec .get .p-link {
-    letter-spacing: 7px;
-  }
-}
-section.poof-sec .get .p-text1 {
-  position: absolute;
-  bottom: 21%;
-  left: 3.5%;
-}
-section.poof-sec .get .p-text1 span {
-  font-weight: bold;
-}
-section.poof-sec .get .p-text2 {
-  position: absolute;
-  bottom: 0;
-  left: 3%;
+  color: #3300cc !important;
+  font-weight: 900;
 }
 
 .h-100 {

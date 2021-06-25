@@ -1,234 +1,209 @@
 section {
 
-    
+&.about-pic {
 
+  .abt-me-img {
+    position: relative;
+    border-radius: 15px;
 
-    &.head {
-        .read {
-            position: relative;
-            top: 5%;
-    
-            .r-icon{
-                position: absolute;
-                width: 16%;
-                left: 4%;
-                top: 6%;
-            }
-    
-            .r-link {
-                position: absolute;
-                top: 50%;
-                left: 50%;
-                transform: translate(-50%, -50%);
-                letter-spacing: 18px;
-                text-decoration: none;
-    
-                    font-weight: 500;
-    
-                    letter-spacing: 18px;
-    
-                    @media only screen and (max-width: $tablet_width) {
-                        letter-spacing: 7px;
-                      }
-                      @media only screen and (max-width: 341px) {
-                        letter-spacing: 7px;
-                      }
-    
-            }
-        }
+    .color-strip {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+  }
+}
 
-        .about {
-            position: relative;
-    
-            .a-icon{
-                position: absolute;
-                width: 20%;
-                right: 5%;
-                bottom: 32%;
-            }
-    
-            .a-link {
-                position: absolute;
-                top: 71%;
-                left: 50%;
-                transform: translate(-50%, -50%);
-                letter-spacing: 18px;
-                text-decoration: none;
-    
-                    font-weight: 500;
-    
-                    letter-spacing: 18px;
-    
-                    @media only screen and (max-width: $tablet_width) {
-                        letter-spacing: 7px;
-                      }
-                      @media only screen and (max-width: 341px) {
-                        letter-spacing: 7px;
-                      }
-    
-              
-            }
-    
-    
-    
-        }
+&.about-brand {
+  margin-top: 20px;
+
+  .abt-brd {
+    background-color: $blue-main;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 15px;
+    padding: 15px;
+    color: #fff;
+
+    .brnd-txt {
+      font-size: 48px;
+      font-weight: 900;
+      line-height: 48px;
     }
 
-
-
-    &.glo-sec {
-        .global {
-            position: relative;
-
-            .g-icon {
-                position: absolute;
-                width: 16%;
-                left: 4%;
-                top: 6%;
-            }
-
-            .g-text1 {
-                position: absolute;
-                top: 50%;
-                left: 2.8%;
-                // font-size: 10px;
-                color: #08086A;
-
-                span {
-                    font-weight: bold;
-                }
-               
-            }
-
-            .g-text2 {
-                position: absolute;
-                top: 77%;
-                // left: 50%;
-                transform: translate(2.5%, -50%);
-                // letter-spacing: 18px;
-                // text-decoration: none;
-
-                h2 {
-                    line-height: 0.8;
-                    // font-size: 3.7rem;
-                }
-
-                a {
-                    text-decoration: none;
-                    line-height: 0.8;
-                    letter-spacing: 5px;
-                }
-
-            }
-        }
+    span {
+      font-weight: 700;
     }
 
-    &.bt-sec {
-        .b-tenets {
-            position: relative;
+    .brnd-img {
+      height: 100%;
+    }
+  }
+}
 
-            .bt-icon {
-                position: absolute;
-                width: 16%;
-                left: 4%;
-                top: 6%;
-            }
+&.about-text-sec {
+  color: $blue-main;
+  margin-top: 40px;
 
-            .bt-text {
-                position: absolute;
-                top: 50%;
-                left: 50%;
-                transform: translate(50%, -50%);
+  p {
+    font-size: 20px;
+    font-weight: 900px;
+  }
+}
 
-                a {
-                    text-decoration: none;
-                    line-height: 0.8;
-                    letter-spacing: 5px;
-                }
+&.all-things {
 
-            }
-        }
+  .thing-txt {
+    font-size: 58px;
+    font-weight: 900;
+    color: $blue-main;
+    margin-bottom: 48px;
+  }
+
+  .thing {
+    position: relative;
+
+    .all-img-1 {
+      position: relative;
+      top: 0%;
+      left: 0%;
+      z-index: 9;
     }
 
-    &.brands-sec {
+    .all-img-2 {
+      position: absolute;
+      top: -31px;
+      left: 17%;
+    }
 
-        hr {
-            width: 50%;
+    .all-img-3 {
+      position: absolute;
+      top: -13%;
+      left: 33%;
+      z-index: 9;
+    }
+
+    .all-img-4 {
+      position: absolute;
+      bottom: 5%;
+      right: 82%;
+      z-index: 9;
+    }
+  }
+}
+
+&.footr {
+  color: $blue-main;
+  padding: 10px 0;
+  margin-top: 20px;
+
+  .home-link {
+    text-decoration: none;
+    color: $blue-main !important;
+    font-weight: 900;
+  }
+}
+
+
+  &.head {
+    .read {
+      position: relative;
+      top: 5%;
+
+      .r-icon {
+        position: absolute;
+        width: 16%;
+        left: 4%;
+        top: 6%;
+      }
+
+      .r-link {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        letter-spacing: 18px;
+        text-decoration: none;
+
+        font-weight: 500;
+
+        letter-spacing: 18px;
+
+        // @media only screen and (max-width: $tablet_width) {
+        //   letter-spacing: 7px;
+        // }
+
+        // @media only screen and (max-width: 341px) {
+        //   letter-spacing: 7px;
+        // }
+
+      }
+    }
+
+    .about {
+      position: relative;
+
+      .a-icon {
+        position: absolute;
+        width: 20%;
+        right: 5%;
+        bottom: 32%;
+      }
+
+      .a-link {
+        position: absolute;
+        top: 71%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        letter-spacing: 18px;
+        text-decoration: none;
+
+        font-weight: 500;
+
+        letter-spacing: 18px;
+
+        // @media only screen and (max-width: $tablet_width) {
+        //   letter-spacing: 7px;
+        // }
+
+        // @media only screen and (max-width: 341px) {
+        //   letter-spacing: 7px;
+        // }
+
+
+      }
+
+
+
+    }
+  }
+  
+  
+  
+  
+  hr {
+    width: 50%;
     border-radius: 20px;
     // color: grey;
     // height: 22px;
     border: none;
     height: 8px;
     background-color: #E6E6E6;
-        }
-
-        .bntab {
-            position: relative;
-
-            .p-icon {
-                position: absolute;
-                // width: 16%;
-                right: 10%;
-                top: 10%;
-
-            }
-        }
+  }
+  
+  
+  .bntab {
+    position: relative;
+  
+  
+    
+    .home-link {
+      text-decoration: none;
+      color: $blue-main !important;
+      font-weight: 900;
     }
-
-    &.poof-sec {
-
-        .get {
-            position: relative;
-
-            .p-icon {
-                position: absolute;
-                width: 16%;
-                left: 4%;
-                top: 6%;
-            }
-
-            .p-link {
-                position: absolute;
-                top: 33%;
-                left: 33%;
-                transform: translate(-50%, -50%);
-                letter-spacing: 18px;
-                text-decoration: none;
-    
-                    font-weight: 500;
-    
-                    letter-spacing: 18px;
-    
-                    @media only screen and (max-width: $tablet_width) {
-                        letter-spacing: 7px;
-                      }
-                      @media only screen and (max-width: 341px) {
-                        letter-spacing: 7px;
-                      }
-    
-              
-            }
-
-            .p-text1 {
-                position: absolute;
-                bottom: 21%;
-                left: 3.5%;
-
-                span {
-                    font-weight: bold;
-                }
-            }
-
-
-            .p-text2 {
-                position: absolute;
-                bottom: 0;
-                left: 3%;
-            }
-        }
-    }
-
-
+  }
 }
 
 
