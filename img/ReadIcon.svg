@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW 2019 (64-Bit) -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="17.8055mm" height="38.7195mm" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 638.03 1387.44"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .str0 {stroke:#3300CC;stroke-width:25.28;stroke-linejoin:round;stroke-miterlimit:22.9256}
+    .fil1 {fill:none}
+    .fil0 {fill:white}
+   ]]>
+  </style>
+ </defs>
+ <g id="Layer_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <g id="_2521575415872">
+   <polygon class="fil0 str0" points="112.15,12.64 525.88,12.64 625.39,112.15 625.39,1126.4 525.88,1225.91 261.04,1225.91 261.04,1374.8 112.15,1225.91 112.15,1225.91 12.64,1126.4 12.64,112.15 "/>
+   <g>
+    <rect class="fil1 str0" x="12.64" y="12.65" width="612.74" height="1213.26" rx="99.5" ry="99.5"/>
+    <polygon class="fil1 str0" points="12.64,1126.4 261.04,1374.8 261.04,1225.91 "/>
+   </g>
+   <g>
+    <line class="fil1 str0" x1="124.98" y1="1047.66" x2="513.05" y2= "1047.66" />
+    <line class="fil1 str0" x1="124.98" y1="947.57" x2="513.05" y2= "947.57" />
+    <line class="fil1 str0" x1="124.98" y1="897.93" x2="513.05" y2= "897.93" />
+    <line class="fil1 str0" x1="124.98" y1="818.86" x2="513.05" y2= "818.86" />
+    <line class="fil1 str0" x1="124.98" y1="739.8" x2="513.05" y2= "739.8" />
+    <line class="fil1 str0" x1="418.87" y1="660.73" x2="513.05" y2= "660.73" />
+    <line class="fil1 str0" x1="418.87" y1="581.66" x2="513.05" y2= "581.66" />
+   </g>
+   <g>
+    <g>
+     <rect class="fil1 str0" transform="matrix(-0.257255 -0.818621 -0.257255 0.818621 294.019 337.853)" width="174.77" height="174.77"/>
+     <rect class="fil1 str0" transform="matrix(-0.81853 0.257545 0.818712 0.256965 249.042 292.892)" width="174.77" height="174.77"/>
+    </g>
+    <g>
+     <rect class="fil1 str0" transform="matrix(-0.110267 -0.350885 -0.110267 0.350885 409.202 220.034)" width="174.77" height="174.77"/>
+     <rect class="fil1 str0" transform="matrix(-0.350846 0.110392 0.350924 0.110143 389.923 200.762)" width="174.77" height="174.77"/>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

@@ -18,3 +18,63 @@
 *{
   outline: none !important;
 }
+
+/////////////////////////////
+
+.heading1-b{
+  color: $blue;
+  font-weight: 700;
+  font-size: 65px;
+  text-align: left !important;
+}
+.main-text{
+  color: $blue;
+  font-size: 27px;
+  padding-top: 103px;
+  font-weight: 300;
+ 
+}
+.positionr{
+  position: relative;
+}
+.positiona{
+  position: absolute;
+  bottom: 8.2px;
+  left: 30px;
+}
+.readicon-lg{
+  width: 24% !important;
+}
+.book-banner{
+  position: relative;
+}
+.card-w-text{
+  position: absolute;
+  top: 10px;
+  left: 30px;
+  margin: 0 !important;
+  color: $white;
+  font-size: 34.5px;
+  font-weight: 300;
+}
+.d-brand{
+  position: absolute;
+  bottom: 15px;
+  left: 30px;
+  margin: 0 !important;
+  color: $white;
+  font-size: 20px;
+  font-weight: 600;
+}
+.sub-name{
+  font-weight: 200;
+}
+.b-text{
+  color: $blue;
+  font-size: 38px;
+  font-weight: 400;
+}
+.text-w{
+  width: 90%;
+  //text-align: center;
+}
