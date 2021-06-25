@@ -1,0 +1,45 @@
+// Font Stacks
+
+@mixin do-font-face($name, $file-name, $url, $type, $weight, $style){
+  @font-face {
+    font-family: $name;
+    @if $type == "otf"{
+      src: url(#{$url + $file-name}.otf) format('truetype');
+    }
+    font-weight: $weight;
+    font-style: $style;
+  }
+}
+
+@include do-font-face('Quicksand-Bold', 'Quicksand-Bold', '../../fonts/', 'otf', normal, normal);
+
+$chivo:     'Chivo', sans-serif;
+$quicksand: 'Quicksand-Bold', serif;
+
+$ffh        : $chivo;
+$ffh2       : $ffh;
+$ffb        : $ffh;
+
+
+// Colors
+
+$green: #CDDDE0;
+$black: #1A1A1A;
+$red: #97040C;
+$gold: #CAAB66;
+$dark-gold: #9D8047;
+
+//  Responsive widths.
+$mobile_width: 600px;
+$tablet_width: 768px;
+$tabView_width: 992px;
+$desktop_width: 1168px;
+$wide_width: 1379px;
+$medium_width: 1201px;
+$wider_width: 1641px;
+
+//Utility
+
+.mb-top {
+  margin-top: -70px;
+}
