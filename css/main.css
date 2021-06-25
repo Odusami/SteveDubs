@@ -265,11 +265,12 @@ a:hover {
 }
 
 h2 {
-  font-family: "neuemachina";
+  font-family: "neuemachina" !important;
   font-weight: bold;
 }
 
 h1 {
+  font-family: "neuemachina" !important;
   font-size: 48px;
   text-align: center;
 }
@@ -383,6 +384,60 @@ section.footr .home-link {
   color: #3300cc !important;
   font-weight: 900;
 }
+section.head .read {
+  position: relative;
+  top: 5%;
+}
+section.head .read .r-icon {
+  position: absolute;
+  width: 16%;
+  left: 4%;
+  top: 6%;
+}
+section.head .read .r-link {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  letter-spacing: 18px;
+  text-decoration: none;
+  font-weight: 500;
+  letter-spacing: 18px;
+}
+section.head .about {
+  position: relative;
+}
+section.head .about .a-icon {
+  position: absolute;
+  width: 20%;
+  right: 5%;
+  bottom: 32%;
+}
+section.head .about .a-link {
+  position: absolute;
+  top: 71%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  letter-spacing: 18px;
+  text-decoration: none;
+  font-weight: 500;
+  letter-spacing: 18px;
+}
+section hr {
+  width: 50%;
+  border-radius: 20px;
+  border: none;
+  height: 8px;
+  background-color: #E6E6E6;
+}
+section .bntab {
+  position: relative;
+}
+section .bntab .home-link {
+  text-decoration: none;
+  color: #3300cc !important;
+  font-weight: 900;
+}
 
 .h-100 {
   height: 100%;
@@ -398,6 +453,72 @@ section.footr .home-link {
 
 * {
   outline: none !important;
+}
+
+.heading1-b {
+  color: #321acc;
+  font-weight: 700;
+  font-size: 65px;
+  text-align: left !important;
+}
+
+.main-text {
+  color: #321acc;
+  font-size: 27px;
+  padding-top: 103px;
+  font-weight: 300;
+}
+
+.positionr {
+  position: relative;
+}
+
+.positiona {
+  position: absolute;
+  bottom: 8.2px;
+  left: 30px;
+}
+
+.readicon-lg {
+  width: 24% !important;
+}
+
+.book-banner {
+  position: relative;
+}
+
+.card-w-text {
+  position: absolute;
+  top: 10px;
+  left: 30px;
+  margin: 0 !important;
+  color: #ffffff;
+  font-size: 34.5px;
+  font-weight: 300;
+}
+
+.d-brand {
+  position: absolute;
+  bottom: 15px;
+  left: 30px;
+  margin: 0 !important;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.sub-name {
+  font-weight: 200;
+}
+
+.b-text {
+  color: #321acc;
+  font-size: 38px;
+  font-weight: 400;
+}
+
+.text-w {
+  width: 90%;
 }
 
 /*# sourceMappingURL=main.css.map */

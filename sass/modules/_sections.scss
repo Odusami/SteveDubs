@@ -1,103 +1,203 @@
 section {
 
-  &.about-pic {
+&.about-pic {
 
-    .abt-me-img {
+  .abt-me-img {
+    position: relative;
+    border-radius: 15px;
+
+    .color-strip {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+  }
+}
+
+&.about-brand {
+  margin-top: 20px;
+
+  .abt-brd {
+    background-color: $blue-main;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 15px;
+    padding: 15px;
+    color: #fff;
+
+    .brnd-txt {
+      font-size: 48px;
+      font-weight: 900;
+      line-height: 48px;
+    }
+
+    span {
+      font-weight: 700;
+    }
+
+    .brnd-img {
+      height: 100%;
+    }
+  }
+}
+
+&.about-text-sec {
+  color: $blue-main;
+  margin-top: 40px;
+
+  p {
+    font-size: 20px;
+    font-weight: 900px;
+  }
+}
+
+&.all-things {
+
+  .thing-txt {
+    font-size: 58px;
+    font-weight: 900;
+    color: $blue-main;
+    margin-bottom: 48px;
+  }
+
+  .thing {
+    position: relative;
+
+    .all-img-1 {
       position: relative;
-      border-radius: 15px;
+      top: 0%;
+      left: 0%;
+      z-index: 9;
+    }
 
-      .color-strip {
+    .all-img-2 {
+      position: absolute;
+      top: -31px;
+      left: 17%;
+    }
+
+    .all-img-3 {
+      position: absolute;
+      top: -13%;
+      left: 33%;
+      z-index: 9;
+    }
+
+    .all-img-4 {
+      position: absolute;
+      bottom: 5%;
+      right: 82%;
+      z-index: 9;
+    }
+  }
+}
+
+&.footr {
+  color: $blue-main;
+  padding: 10px 0;
+  margin-top: 20px;
+
+  .home-link {
+    text-decoration: none;
+    color: $blue-main !important;
+    font-weight: 900;
+  }
+}
+
+
+  &.head {
+    .read {
+      position: relative;
+      top: 5%;
+
+      .r-icon {
+        position: absolute;
+        width: 16%;
+        left: 4%;
+        top: 6%;
+      }
+
+      .r-link {
         position: absolute;
         top: 50%;
         left: 50%;
         transform: translate(-50%, -50%);
+        letter-spacing: 18px;
+        text-decoration: none;
+
+        font-weight: 500;
+
+        letter-spacing: 18px;
+
+        // @media only screen and (max-width: $tablet_width) {
+        //   letter-spacing: 7px;
+        // }
+
+        // @media only screen and (max-width: 341px) {
+        //   letter-spacing: 7px;
+        // }
+
       }
     }
-  }
 
-  &.about-brand {
-    margin-top: 20px;
-
-    .abt-brd {
-      background-color: $blue-main;
-      display: flex;
-      justify-content: space-between;
-      border-radius: 15px;
-      padding: 15px;
-      color: #fff;
-
-      .brnd-txt {
-        font-size: 48px;
-        font-weight: 900;
-        line-height: 48px;
-      }
-
-      span {
-        font-weight: 700;
-      }
-
-      .brnd-img {
-        height: 100%;
-      }
-    }
-  }
-
-  &.about-text-sec {
-    color: $blue-main;
-    margin-top: 40px;
-
-    p {
-      font-size: 20px;
-      font-weight: 900px;
-    }
-  }
-
-  &.all-things {
-
-    .thing-txt {
-      font-size: 58px;
-      font-weight: 900;
-      color: $blue-main;
-      margin-bottom: 48px;
-    }
-
-    .thing {
+    .about {
       position: relative;
 
-      .all-img-1 {
-        position: relative;
-        top: 0%;
-        left: 0%;
-        z-index: 9;
-      }
-  
-      .all-img-2 {
+      .a-icon {
         position: absolute;
-        top: -31px;
-        left: 17%;
+        width: 20%;
+        right: 5%;
+        bottom: 32%;
       }
-  
-      .all-img-3 {
+
+      .a-link {
         position: absolute;
-        top: -13%;
-        left: 33%;
-        z-index: 9;
+        top: 71%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        letter-spacing: 18px;
+        text-decoration: none;
+
+        font-weight: 500;
+
+        letter-spacing: 18px;
+
+        // @media only screen and (max-width: $tablet_width) {
+        //   letter-spacing: 7px;
+        // }
+
+        // @media only screen and (max-width: 341px) {
+        //   letter-spacing: 7px;
+        // }
+
+
       }
-  
-      .all-img-4 {
-        position: absolute;
-        bottom: 5%;
-        right: 82%;
-        z-index: 9;
-      }
+
+
+
     }
   }
-
-  &.footr {
-    color: $blue-main;
-    padding: 10px 0;
-    margin-top: 20px;
-
+  
+  
+  
+  
+  hr {
+    width: 50%;
+    border-radius: 20px;
+    // color: grey;
+    // height: 22px;
+    border: none;
+    height: 8px;
+    background-color: #E6E6E6;
+  }
+  
+  
+  .bntab {
+    position: relative;
+  
+  
+    
     .home-link {
       text-decoration: none;
       color: $blue-main !important;
@@ -105,3 +205,5 @@ section {
     }
   }
 }
+
+
