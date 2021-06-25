@@ -458,15 +458,80 @@ section .bntab .home-link {
 .heading1-b {
   color: #321acc;
   font-weight: 700;
-  font-size: 65px;
+  font-size: 63px;
   text-align: left !important;
+}
+@media only screen and (max-width: 537px) {
+  .heading1-b {
+    font-size: 58px;
+  }
+}
+@media only screen and (max-width: 481px) {
+  .heading1-b {
+    font-size: 50px;
+  }
+}
+@media only screen and (max-width: 440px) {
+  .heading1-b {
+    font-size: 44px;
+  }
+}
+@media only screen and (max-width: 388px) {
+  .heading1-b {
+    font-size: 40px;
+  }
+}
+@media only screen and (max-width: 320px) {
+  .heading1-b {
+    font-size: 28px;
+  }
+}
+@media only screen and (max-width: 280px) {
+  .heading1-b {
+    font-size: 25px;
+  }
 }
 
 .main-text {
   color: #321acc;
-  font-size: 27px;
-  padding-top: 103px;
+  font-size: 22px;
+  padding-top: 20px;
   font-weight: 300;
+  font-family: "neuemachina";
+}
+@media only screen and (max-width: 539px) {
+  .main-text {
+    font-size: 19px;
+  }
+}
+@media only screen and (max-width: 481px) {
+  .main-text {
+    font-size: 17px;
+    padding-top: 16px;
+  }
+}
+@media only screen and (max-width: 440px) {
+  .main-text {
+    font-size: 15px;
+    padding-top: 15px;
+  }
+}
+@media only screen and (max-width: 388px) {
+  .main-text {
+    padding-top: 13px;
+  }
+}
+@media only screen and (max-width: 320px) {
+  .main-text {
+    font-size: 13px;
+    padding-top: 10px;
+  }
+}
+@media only screen and (max-width: 280px) {
+  .main-text {
+    font-size: 9px;
+    padding-top: 8px;
+  }
 }
 
 .positionr {
@@ -482,7 +547,11 @@ section .bntab .home-link {
 .readicon-lg {
   width: 24% !important;
 }
-
+@media only screen and (max-width: 400px) {
+  .readicon-lg {
+    margin-top: 30px !important;
+  }
+}
 .book-banner {
   position: relative;
 }
@@ -496,6 +565,31 @@ section .bntab .home-link {
   font-size: 34.5px;
   font-weight: 300;
 }
+@media only screen and (max-width: 481px) {
+  .card-w-text {
+    font-size: 31.5px;
+  }
+}
+@media only screen and (max-width: 440px) {
+  .card-w-text {
+    font-size: 28.5px;
+  }
+}
+@media only screen and (max-width: 388px) {
+  .card-w-text {
+    font-size: 22px;
+  }
+}
+@media only screen and (max-width: 320px) {
+  .card-w-text {
+    font-size: 17px;
+  }
+}
+@media only screen and (max-width: 280px) {
+  .card-w-text {
+    font-size: 14px;
+  }
+}
 
 .d-brand {
   position: absolute;
@@ -506,6 +600,26 @@ section .bntab .home-link {
   font-size: 20px;
   font-weight: 600;
 }
+@media only screen and (max-width: 481px) {
+  .d-brand {
+    font-size: 17px;
+  }
+}
+@media only screen and (max-width: 440px) {
+  .d-brand {
+    font-size: 14px;
+  }
+}
+@media only screen and (max-width: 388px) {
+  .d-brand {
+    font-size: 9px;
+  }
+}
+@media only screen and (max-width: 280px) {
+  .d-brand {
+    font-size: 6.5px;
+  }
+}
 
 .sub-name {
   font-weight: 200;
@@ -513,8 +627,34 @@ section .bntab .home-link {
 
 .b-text {
   color: #321acc;
-  font-size: 38px;
+  font-size: 35px;
   font-weight: 400;
+  font-family: "neuemachina";
+}
+@media only screen and (max-width: 539px) {
+  .b-text {
+    font-size: 32px;
+  }
+}
+@media only screen and (max-width: 481px) {
+  .b-text {
+    font-size: 30px;
+  }
+}
+@media only screen and (max-width: 440px) {
+  .b-text {
+    font-size: 28px;
+  }
+}
+@media only screen and (max-width: 320px) {
+  .b-text {
+    font-size: 26px;
+  }
+}
+@media only screen and (max-width: 280px) {
+  .b-text {
+    font-size: 22px;
+  }
 }
 
 .text-w {
