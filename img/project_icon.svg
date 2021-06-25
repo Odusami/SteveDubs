@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW 2019 (64-Bit) -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="16.1218mm" height="11.6095mm" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 301.64 217.22"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .str0 {stroke:#3300CC;stroke-width:9.36;stroke-linejoin:round;stroke-miterlimit:22.9256}
+    .fil1 {fill:none}
+    .fil0 {fill:white}
+   ]]>
+  </style>
+ </defs>
+ <g id="Layer_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <g id="_1648347301440">
+   <polygon class="fil0" points="107.7,25.04 251.06,25.04 251.06,108.38 292.81,108.38 296.97,129.33 251.06,186.61 250.84,191.73 246.83,191.73 209.34,212.54 25.62,212.54 4.68,191.6 4.68,66.79 4.68,25.62 25.62,4.68 87.34,4.68 "/>
+   <polygon class="fil1 str0" points="209.34,45.85 108.29,45.85 108.29,25.62 87.34,4.68 25.62,4.68 4.68,25.62 4.68,66.79 4.68,191.59 25.62,212.54 209.34,212.54 230.28,191.59 230.28,66.79 "/>
+   <g>
+    <polygon class="fil1 str0" points="251.06,25.03 46.4,25.03 25.45,45.98 25.45,191.73 251.06,191.73 "/>
+    <polygon class="fil1 str0" points="46.4,25.03 25.45,45.98 46.4,45.98 "/>
+   </g>
+   <polygon class="fil1 str0" points="292.81,108.38 109.09,108.38 71.36,129.33 21.46,191.59 25.62,212.54 209.34,212.54 247.06,191.59 296.97,129.33 "/>
+  </g>
+ </g>
+</svg>
