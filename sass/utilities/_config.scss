@@ -11,19 +11,31 @@
   }
 }
 
-@include do-font-face('NeueMachina-Regular', 'NeueMachina-Regular', '../../fonts/', 'otf', normal, normal);
-@include do-font-face('NeueMachina-Ultrabold', 'NeueMachina-Ultrabold', '../../fonts/', 'otf', bold, normal);
+
+@include do-font-face('NeueMachina', 'NeueMachina-Regular', '../fonts/', 'otf', normal, normal);
+@include do-font-face('NeueMachina', 'NeueMachina-Ultrabold', '../fonts/', 'otf', 500, bold);
 @include do-font-face('Quicksand-Bold', 'Quicksand-Bold', '../../fonts/', 'otf', normal, normal);
 
-$NeueMachina:     'NeueMachina-Regular', sans-serif;
-$NeueMachina-bold: 'QQuicksand-Bold', serif;
+$neuemachina : 'NeueMachina',
+sans-serif;
+$neuemachina : 'NeueMachina',
+sans-serif;
 
-$ffh        : $NeueMachina;
-$ffh2       : $ffh;
-$ffb        : $NeueMachina-bold;
+$ffb: 'neuemachina';
+$ffh: 'neuemachina';
+
+$light : 400;
+$normal : normal;
+$semibold : 500;
+$bold : bold;
+$black-weight : 700;
 
 
 // Colors
+$blue-main: #3300cc;
+$red : #E41919;
+$orange: #F05928;
+$grey: #ffffff;
 
 $green: #CDDDE0;
 $black: #1A1A1A;
@@ -34,17 +46,3 @@ $blue:  #321acc;
 $white: #ffffff;
 
 
-//  Responsive widths.
-$mobile_width: 600px;
-$tablet_width: 768px;
-$tabView_width: 992px;
-$desktop_width: 1168px;
-$wide_width: 1379px;
-$medium_width: 1201px;
-$wider_width: 1641px;
-
-//Utility
-
-.mb-top {
-  margin-top: -70px;
-}

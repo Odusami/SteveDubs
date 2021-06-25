@@ -1,10 +1,12 @@
 html,
 body {
   overflow-x: hidden;
+  font-family: $ffb;
 }
 
 body {
   background-color: #444;
+  font-family: $ffb;
 }
 
 main{
@@ -18,7 +20,7 @@ a {
   color: $black;
   text-decoration: none;
   cursor: pointer;
-
+  
   &:hover {
     color: $red;
     text-decoration: none;
