@@ -149,6 +149,16 @@ section {
 
     &.brands-sec {
 
+        hr {
+            width: 50%;
+    border-radius: 20px;
+    // color: grey;
+    // height: 22px;
+    border: none;
+    height: 8px;
+    background-color: #E6E6E6;
+        }
+
         .bntab {
             position: relative;
 

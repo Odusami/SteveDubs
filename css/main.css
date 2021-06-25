@@ -401,6 +401,13 @@ section.bt-sec .b-tenets .bt-text a {
   line-height: 0.8;
   letter-spacing: 5px;
 }
+section.brands-sec hr {
+  width: 50%;
+  border-radius: 20px;
+  border: none;
+  height: 8px;
+  background-color: #E6E6E6;
+}
 section.brands-sec .bntab {
   position: relative;
 }
