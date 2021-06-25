@@ -1,13 +1,21 @@
 @font-face {
+  font-family: "NeueMachina";
+  src: url(../fonts/NeueMachina-Regular.otf) format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: "NeueMachina";
+  src: url(../fonts/NeueMachina-Ultrabold.otf) format("truetype");
+  font-weight: 500;
+  font-style: bold;
+}
+@font-face {
   font-family: "Quicksand-Bold";
   src: url(../../fonts/Quicksand-Bold.otf) format("truetype");
   font-weight: normal;
   font-style: normal;
 }
-.mb-top {
-  margin-top: -70px;
-}
-
 html {
   font-family: sans-serif;
   -ms-text-size-adjust: 100%;
@@ -231,10 +239,12 @@ th {
 html,
 body {
   overflow-x: hidden;
+  font-family: "neuemachina";
 }
 
 body {
   background-color: #444;
+  font-family: "neuemachina";
 }
 
 main {
@@ -255,7 +265,7 @@ a:hover {
 }
 
 h2 {
-  font-family: "Chivo", sans-serif;
+  font-family: "neuemachina";
   font-weight: bold;
 }
 
@@ -289,6 +299,63 @@ h4 {
 
 h5 {
   font-size: 18px;
+}
+
+section.about-pic .abt-me-img {
+  position: relative;
+  border-radius: 15px;
+}
+section.about-pic .abt-me-img .color-strip {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+section.about-brand {
+  margin-top: 20px;
+}
+section.about-brand .abt-brd {
+  background-color: #3300cc;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 15px;
+  padding: 15px;
+  color: #fff;
+}
+section.about-brand .abt-brd .brnd-txt {
+  font-size: 48px;
+  font-weight: 900;
+  line-height: 48px;
+}
+section.about-brand .abt-brd span {
+  font-weight: 700;
+}
+section.about-brand .abt-brd .brnd-img {
+  height: 100%;
+}
+section.about-text-sec {
+  color: #3300cc;
+  margin-top: 40px;
+}
+section.about-text-sec p {
+  font-size: 20px;
+  font-weight: 900px;
+}
+section.all-things .thing {
+  position: absolute;
+  background: url(../img/grey-about.svg) no-repeat center;
+  background-size: 50%;
+}
+section.all-things .thing .thing-txt {
+  font-size: 58px;
+  font-weight: 900;
+  color: #3300cc;
+  margin: 20px;
+}
+section.all-things .thing .all-thing-img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
 }
 
 .h-100 {

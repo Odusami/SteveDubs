@@ -1,3 +1,83 @@
 section {
 
+  &.about-pic {
+
+    .abt-me-img {
+      position: relative;
+      border-radius: 15px;
+
+      .color-strip {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+      }
+    }
+  }
+
+  &.about-brand {
+    margin-top: 20px;
+
+    .abt-brd {
+      background-color: $blue-main;
+      display: flex;
+      justify-content: space-between;
+      border-radius: 15px;
+      padding: 15px;
+      color: #fff;
+
+      .brnd-txt {
+        font-size: 48px;
+        font-weight: 900;
+        line-height: 48px;
+      }
+
+      span {
+        font-weight: 700;
+      }
+
+      .brnd-img {
+        height: 100%;
+      }
+    }
+  }
+
+  &.about-text-sec {
+    color: $blue-main;
+    margin-top: 40px;
+
+    p {
+      font-size: 20px;
+      font-weight: 900px;
+    }
+  }
+
+  &.all-things {
+      
+      .thing {
+          position: absolute;
+          background: url(../img/grey-about.svg) no-repeat center;
+      background-size: 50%;
+    //   padding: 70px;
+
+      .thing-txt {
+        font-size: 58px;
+        font-weight: 900;
+        color: $blue-main;
+        margin: 20px;
+      }
+
+      .all-thing-img {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+      }
+  
+    //   .all-wrap {
+    //       position: relative;
+    //   }
+    }
+
+  }
+
 }
