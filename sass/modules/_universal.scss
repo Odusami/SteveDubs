@@ -24,10 +24,10 @@
 .heading1-b{
   color: $blue;
   font-weight: 700;
-  font-size: 63px;
+  font-size: 57px;
   text-align: left !important;
   @media only screen and (max-width: 537px) {
-    font-size: 58px;
+    font-size: 52px;
 
   }
   @media only screen and (max-width: 481px) {
@@ -35,52 +35,88 @@
 
   }
   @media only screen and (max-width: 440px) {
-    font-size: 44px;
+    font-size: 42px;
+
+  }
+  @media only screen and (max-width: 415px) {
+    font-size: 38px;
 
   }
   @media only screen and (max-width: 388px) {
-    font-size: 40px;
+    font-size: 36.2px;
+
+  }
+  @media only screen and (max-width: 375px) {
+    font-size: 36px;
+  }
+  @media only screen and (max-width: 359px) {
+    font-size: 29px;
 
   }
   @media only screen and (max-width: 320px) {
-    font-size: 28px;
+    font-size: 25px;
 
   }
   @media only screen and (max-width: 280px) {
-    font-size: 25px;
+    font-size: 21px;
 
   }
 }
 .main-text{
   color: $blue;
   font-size: 22px;
-  padding-top: 20px;
   font-weight: 300;
   font-family: $ffh;
-  @media only screen and (max-width: 539px) {
+  @media only screen and (max-width: 537px) {
     font-size: 19px;
-
   }
   @media only screen and (max-width: 481px) {
     font-size: 17px;
-    padding-top: 16px;
 
   }
   @media only screen and (max-width: 440px) {
     font-size: 15px;
-    padding-top: 15px;
   }
+ 
   @media only screen and (max-width: 388px) {
-    padding-top: 13px;
+    font-size: 14px;
   }
-  @media only screen and (max-width: 320px) {
+  @media only screen and (max-width: 375px) {
     font-size: 13px;
-    padding-top: 10px;
-
+  }
+ 
+  @media only screen and (max-width: 320px) {
+    font-size: 12px;
   }
   @media only screen and (max-width: 280px) {
     font-size: 9px;
+  }
+ 
+}
+.padd-1{
+  padding-top: 13px;
+  @media only screen and (max-width: 537px) {
+    padding-top: 12px;
+  }
+  @media only screen and (max-width: 481px) {
+    padding-top: 13px;
+
+  }
+  @media only screen and (max-width: 440px) {
+    padding-top: 9px;
+  }
+  @media only screen and (max-width: 415px) {
     padding-top: 8px;
+
+  }
+  
+  @media only screen and (max-width: 359px) {
+    padding-top: 5px;
+
+  }
+  @media only screen and (max-width: 320px) {
+    padding-top: 4.3px;
+
   }
  
 }
@@ -112,29 +148,29 @@
   left: 30px;
   margin: 0 !important;
   color: $white;
-  font-size: 34.5px;
+  font-size: 31.5px;
   font-weight: 300;
   
-  @media only screen and (max-width: 481px) {
-    font-size: 31.5px;
+  @media only screen and (max-width: 523px) {
+    font-size: 27.5px;
     
 
   }
-  @media only screen and (max-width: 440px) {
-    font-size: 28.5px;
+  @media only screen and (max-width: 457px) {
+    font-size: 23.5px;
     
   }
-  @media only screen and (max-width: 388px) {
-    font-size: 22px;
+  @media only screen and (max-width: 391px) {
+    font-size: 19px;
 
   }
-  @media only screen and (max-width: 320px) {
-    font-size: 17px;
+  @media only screen and (max-width: 341px) {
+    font-size: 16px;
     
 
   }
   @media only screen and (max-width: 280px) {
-    font-size: 14px;
+    font-size: 13.5px;
   } 
 }
 .d-brand{
@@ -143,55 +179,65 @@
   left: 30px;
   margin: 0 !important;
   color: $white;
-  font-size: 20px;
+  font-size: 19px;
   font-weight: 600;
-  @media only screen and (max-width: 481px) {
+  @media only screen and (max-width: 523px) {
     font-size: 17px;
     
 
   }
-  @media only screen and (max-width: 440px) {
-    font-size: 14px;
+  @media only screen and (max-width: 457px) {
+    font-size: 14.5px;
     
   }
-  @media only screen and (max-width: 388px) {
-    font-size: 9px;
+  @media only screen and (max-width: 391px) {
+    font-size: 11px;
 
   }
+  @media only screen and (max-width: 341px) {
+    font-size: 9.5px;
+    
 
+  }
   @media only screen and (max-width: 280px) {
-    font-size: 6.5px;
+    font-size: 8px;
   } 
 }
 .sub-name{
-  font-weight: 200;
+  font-weight: 100;
 }
 .b-text{
   color: $blue;
-  font-size: 35px;
+  font-size: 31px;
   font-weight: 400;
   font-family: $ffh;
   @media only screen and (max-width: 539px) {
-    font-size: 32px;
+    font-size: 29px;
 
   }
   @media only screen and (max-width: 481px) {
-    font-size: 30px;
+    font-size: 27px;
 
   }
   @media only screen and (max-width: 440px) {
-    font-size: 28px;
+    font-size: 21px;
+  }
+  @media only screen and (max-width: 375px) {
+    font-size: 19px;
   }
   
   @media only screen and (max-width: 320px) {
-    font-size: 26px;
+    font-size: 16px;
 
   }
   @media only screen and (max-width: 280px) {
-    font-size: 22px;
+    font-size: 12.8px;
   }
 }
 .text-w{
   width: 90%;
   //text-align: center;
+}
+.text-indent{
+  text-indent: 12px;
 }
