@@ -596,11 +596,7 @@ section .bntab .home-link {
 .readicon-lg {
   width: 24% !important;
 }
-@media only screen and (max-width: 400px) {
-  .readicon-lg {
-    margin-top: 30px !important;
-  }
-}
+
 .book-banner {
   position: relative;
 }
@@ -722,6 +718,20 @@ section .bntab .home-link {
 
 .text-indent {
   text-indent: 12px;
+}
+
+.resp-mb {
+  margin-bottom: 40px;
+}
+@media only screen and (max-width: 414px) {
+  .resp-mb {
+    margin-bottom: 28px;
+  }
+}
+@media only screen and (max-width: 375px) {
+  .resp-mb {
+    margin-bottom: 15px;
+  }
 }
 
 /*# sourceMappingURL=main.css.map */

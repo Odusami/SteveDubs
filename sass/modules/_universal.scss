@@ -130,14 +130,7 @@
 }
 .readicon-lg{
   width: 24% !important;
-  @media only screen and (max-width: 400px) {
-    margin-top: 30px !important;
-  }
-  @media only screen and (max-width: 407px) {
-   
-   
-
-  }
+  
 }
 .book-banner{
   position: relative;
@@ -240,4 +233,15 @@
 }
 .text-indent{
   text-indent: 12px;
+}
+.resp-mb{
+  margin-bottom: 40px;
+  @media only screen and (max-width: 414px) {
+    margin-bottom: 28px;
+
+  }
+  @media only screen and (max-width: 375px) {
+    margin-bottom: 15px;
+
+  }
 }
