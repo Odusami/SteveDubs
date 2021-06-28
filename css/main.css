@@ -458,15 +458,129 @@ section .bntab .home-link {
 .heading1-b {
   color: #321acc;
   font-weight: 700;
-  font-size: 65px;
+  font-size: 57px;
   text-align: left !important;
+}
+@media only screen and (max-width: 537px) {
+  .heading1-b {
+    font-size: 52px;
+  }
+}
+@media only screen and (max-width: 481px) {
+  .heading1-b {
+    font-size: 50px;
+  }
+}
+@media only screen and (max-width: 440px) {
+  .heading1-b {
+    font-size: 42px;
+  }
+}
+@media only screen and (max-width: 415px) {
+  .heading1-b {
+    font-size: 38px;
+  }
+}
+@media only screen and (max-width: 388px) {
+  .heading1-b {
+    font-size: 36.2px;
+  }
+}
+@media only screen and (max-width: 375px) {
+  .heading1-b {
+    font-size: 36px;
+  }
+}
+@media only screen and (max-width: 359px) {
+  .heading1-b {
+    font-size: 29px;
+  }
+}
+@media only screen and (max-width: 320px) {
+  .heading1-b {
+    font-size: 25px;
+  }
+}
+@media only screen and (max-width: 280px) {
+  .heading1-b {
+    font-size: 21px;
+  }
 }
 
 .main-text {
   color: #321acc;
-  font-size: 27px;
-  padding-top: 103px;
+  font-size: 22px;
   font-weight: 300;
+  font-family: "neuemachina";
+}
+@media only screen and (max-width: 537px) {
+  .main-text {
+    font-size: 19px;
+  }
+}
+@media only screen and (max-width: 481px) {
+  .main-text {
+    font-size: 17px;
+  }
+}
+@media only screen and (max-width: 440px) {
+  .main-text {
+    font-size: 15px;
+  }
+}
+@media only screen and (max-width: 388px) {
+  .main-text {
+    font-size: 14px;
+  }
+}
+@media only screen and (max-width: 375px) {
+  .main-text {
+    font-size: 13px;
+  }
+}
+@media only screen and (max-width: 320px) {
+  .main-text {
+    font-size: 12px;
+  }
+}
+@media only screen and (max-width: 280px) {
+  .main-text {
+    font-size: 9px;
+  }
+}
+
+.padd-1 {
+  padding-top: 13px;
+}
+@media only screen and (max-width: 537px) {
+  .padd-1 {
+    padding-top: 12px;
+  }
+}
+@media only screen and (max-width: 481px) {
+  .padd-1 {
+    padding-top: 13px;
+  }
+}
+@media only screen and (max-width: 440px) {
+  .padd-1 {
+    padding-top: 9px;
+  }
+}
+@media only screen and (max-width: 415px) {
+  .padd-1 {
+    padding-top: 8px;
+  }
+}
+@media only screen and (max-width: 359px) {
+  .padd-1 {
+    padding-top: 5px;
+  }
+}
+@media only screen and (max-width: 320px) {
+  .padd-1 {
+    padding-top: 4.3px;
+  }
 }
 
 .positionr {
@@ -493,8 +607,33 @@ section .bntab .home-link {
   left: 30px;
   margin: 0 !important;
   color: #ffffff;
-  font-size: 34.5px;
+  font-size: 31.5px;
   font-weight: 300;
+}
+@media only screen and (max-width: 523px) {
+  .card-w-text {
+    font-size: 27.5px;
+  }
+}
+@media only screen and (max-width: 457px) {
+  .card-w-text {
+    font-size: 23.5px;
+  }
+}
+@media only screen and (max-width: 391px) {
+  .card-w-text {
+    font-size: 19px;
+  }
+}
+@media only screen and (max-width: 341px) {
+  .card-w-text {
+    font-size: 16px;
+  }
+}
+@media only screen and (max-width: 280px) {
+  .card-w-text {
+    font-size: 13.5px;
+  }
 }
 
 .d-brand {
@@ -503,22 +642,96 @@ section .bntab .home-link {
   left: 30px;
   margin: 0 !important;
   color: #ffffff;
-  font-size: 20px;
+  font-size: 19px;
   font-weight: 600;
+}
+@media only screen and (max-width: 523px) {
+  .d-brand {
+    font-size: 17px;
+  }
+}
+@media only screen and (max-width: 457px) {
+  .d-brand {
+    font-size: 14.5px;
+  }
+}
+@media only screen and (max-width: 391px) {
+  .d-brand {
+    font-size: 11px;
+  }
+}
+@media only screen and (max-width: 341px) {
+  .d-brand {
+    font-size: 9.5px;
+  }
+}
+@media only screen and (max-width: 280px) {
+  .d-brand {
+    font-size: 8px;
+  }
 }
 
 .sub-name {
-  font-weight: 200;
+  font-weight: 100;
 }
 
 .b-text {
   color: #321acc;
-  font-size: 38px;
+  font-size: 31px;
   font-weight: 400;
+  font-family: "neuemachina";
+}
+@media only screen and (max-width: 539px) {
+  .b-text {
+    font-size: 29px;
+  }
+}
+@media only screen and (max-width: 481px) {
+  .b-text {
+    font-size: 27px;
+  }
+}
+@media only screen and (max-width: 440px) {
+  .b-text {
+    font-size: 21px;
+  }
+}
+@media only screen and (max-width: 375px) {
+  .b-text {
+    font-size: 19px;
+  }
+}
+@media only screen and (max-width: 320px) {
+  .b-text {
+    font-size: 16px;
+  }
+}
+@media only screen and (max-width: 280px) {
+  .b-text {
+    font-size: 12.8px;
+  }
 }
 
 .text-w {
   width: 90%;
+}
+
+.text-indent {
+  text-indent: 12px;
+}
+
+.resp-mb {
+  margin-bottom: 40px;
+}
+@media only screen and (max-width: 414px) {
+  .resp-mb {
+    margin-bottom: 28px;
+  }
+}
+@media only screen and (max-width: 375px) {
+  .resp-mb {
+    margin-bottom: 15px;
+  }
 }
 
 /*# sourceMappingURL=main.css.map */
