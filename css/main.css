@@ -512,6 +512,7 @@ section .bntab .home-link {
   font-size: 22px;
   font-weight: 300;
   font-family: "neuemachina";
+  line-height: 26px;
 }
 @media only screen and (max-width: 537px) {
   .main-text {
@@ -718,6 +719,14 @@ section .bntab .home-link {
 
 .text-indent {
   text-indent: 12px;
+}
+
+.hyphen {
+  word-break: break-word;
+  -webkit-hyphens: auto;
+  -moz-hyphens: auto;
+  -ms-hyphens: auto;
+  hyphens: auto;
 }
 
 .resp-mb {
