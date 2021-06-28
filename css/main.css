@@ -458,6 +458,31 @@ section.poof-sec .get .p-text2 {
   bottom: 0;
   left: 3%;
 }
+section.pic-sec .pic {
+  position: relative;
+}
+section.pic-sec .pic .p-icon {
+  position: absolute;
+  right: 10%;
+  top: 10%;
+}
+section.pin-sec .purple {
+  background-color: #fff;
+  border: 3px solid #3300CC;
+  position: relative;
+  border-radius: 20px;
+}
+section.pin-sec .purple .bijou {
+  padding: 8px 120px;
+}
+section.pin-sec .blue {
+  background-color: #3300CC;
+  position: relative;
+  border-radius: 20px;
+}
+section.pin-sec .blue .piner {
+  padding: 8px 10px;
+}
 
 .h-100 {
   height: 100%;

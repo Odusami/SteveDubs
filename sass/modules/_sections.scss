@@ -225,6 +225,65 @@ section {
         }
     }
 
+    &.pic-sec {
+
+        .pic {
+            position: relative;
+
+            .p-icon{
+                position: absolute;
+                // width: 16%;
+                right: 10%;
+                top: 10%;
+            }
+        }
+
+     
+       
+    }
+
+    &.pin-sec {
+
+        .purple{
+            background-color: #fff;
+            border: 3px solid #3300CC;
+            position: relative;
+            border-radius: 20px;
+
+            
+            .bijou {
+                // position: absolute;
+                // width: 16%;
+                // right: 4%;
+                // top: 6%;
+                padding: 8px 120px;
+            }
+        
+        }
+
+
+      .blue {
+        background-color: #3300CC;
+        position: relative;
+        border-radius: 20px;
+    //   }
+        // .pin-logo {
+         
+
+
+            .piner {
+                // position: absolute;
+                // width: 16%;
+                // left: 4%;
+                // top: 6%;
+                padding: 8px 10px;
+            }
+
+
+        // }
+      }
+    }
+
 }
 
 
