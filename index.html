@@ -11,14 +11,8 @@
     <link rel="apple-touch-icon" href="icon.png">
     <!-- Place favicon.ico in the root directory -->
 
-
-    <!-- <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css"> -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/css/bootstrap.min.css"
-        integrity="sha384-B0vP5xmATw1+K9KRQjQERJvTumQW0nPEzvF6L/Z6nronJ3oUOFUFpCjEUQouq2+l" crossorigin="anonymous">
-
-    <!-- <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css"> -->
+    <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css">
     <!-- <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css"> -->
-
     <link rel="stylesheet" href="css/main.css">
 
     <meta name="theme-color" content="#fafafa">
@@ -26,235 +20,263 @@
 
 <body>
 
-    <main class="home">
-        <section class="head pt-5">
-            <div class="container">
-                <div class="row">
-                    <!-- FIRST COLUMN  -->
-                    <div class="col-6 ">
-                        <div class=" mb-auto">
-                            <img style="padding: 14px;" class="img-fluid" src="img/logo.png" alt="">
-                        </div>
-
-                        <div class="read" style="position: relative;">
-
-                            <img class="img-fluid" src="img/read-tab.jpg" alt="">
-
-
-                            <img class="img-fluid r-icon" src="img/read-icon.svg" alt="">
-
-
-                            <!-- <div class="h-text d-flex justify-content-center align-items-center"> -->
-
-                            <a href="#" class="r-link">
-                                READ
-                            </a>
-
-                        </div>
-
+<main class="home">
+    <section class="head">
+        <div class="container">
+            <div class="row">
+                <!-- FIRST COLUMN  -->
+                <div class="col-6">
+                    <div class="mb-auto">
+                        <a href="#">
+                            <img class="img-fluid" src="img/logo.png" alt="">
+                        </a>
                     </div>
 
-                    <!-- SECOND COLUMN  -->
-                    <div class="col-6">
-                        <div class="about">
+                    <a href="#" class="read d-block" style="position: relative;">
+                        <img class="img-fluid" src="img/read-tab.jpg" alt="">
 
-                            <img class="img-fluid" src="img/about-tab.jpg" alt="">
+                        <img class="img-fluid r-icon" src="img/read-icon.svg" alt="">
 
-                            <img class="img-fluid a-icon" src="img/about-icon.svg" alt="">
+                        <h2 class="r-link">READ</h2>
+                    </a>
 
-                            <a href="#" class="a-link">
-                                ABOUT
-                            </a>
+                </div>
 
-                        </div>
+                <!-- SECOND COLUMN  -->
+                <div class="col-6">
+                    <a href="about.html" class="about d-block">
+                        <img class="img-fluid" src="img/about-tab.jpg" alt="">
 
-                    </div>
+                        <img class="img-fluid a-icon" src="img/about-icon.svg" alt="">
 
-
+                        <h2 class="a-link">ABOUT</h2>
+                    </a>
                 </div>
             </div>
-        </section>
-        <!-- STOPS HERE  -->
+        </div>
+    </section>
+    <!-- STOPS HERE  -->
 
 
+    <!-- GLOBAL SECTION  -->
+    <section class="glo-sec">
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <a href="#" class="global d-block">
+                        <img class="img-fluid" src="img/playglobal-tab.jpg" alt="">
 
-        <!-- GLOBAL SECTION  -->
+                        <img class="img-fluid g-icon" src="img/books-icon.svg" alt="">
 
-        <section class="pt-5 glo-sec">
-            <div class="container">
+                        <div class="text">
+                            <p>On <strong>Branding</strong></p>
 
-                <div class="global">
-                    <img class="img-fluid" src="img/playglobal-tab.jpg" alt="">
-
-                    <img class="img-fluid g-icon" src="img/books-icon.svg" alt="">
-
-                    <p class="g-text1">On <span>Branding</span></p>
-
-                    <div class="row g-text2">
-                        <div class="col-7">
-                            <h2>PLAY GLOBAL? LOOK GLOBAL</h2>
+                            <div class="d-flex">
+                                <h2>PLAY GLOBAL? LOOK GLOBAL</h2>
+                                <p class="text-center">GET <br> BOOK</p>
+                            </div>
                         </div>
-
-                        <div class="col-5 my-auto text-center">
-                            <a href="#">GET <br> BOOK</a>
-                        </div>
-                    </div>
-
-                </div>
-
-
-            </div>
-        </section>
-
-
-
-        <!-- BRAND TENETS  -->
-
-        <section class="bt-sec pt-5">
-            <div class="container">
-
-                <div class="b-tenets">
-                    <img src="img/brandtenets-tab.jpg" class="img-fluid" alt="">
-
-                    <img src="img/brandtenets-icon.svg" class="img-fluid bt-icon" alt="">
-
-                    <div class="bt-text">
-
-                        <a href="#">BRAND<br> TENETS</a>
-
-                    </div>
+                    </a>
                 </div>
             </div>
-        </section>
-
-        <section class="brands-sec pt-5">
-            <div class="container">
-                <div class="row">
-                    <div class="col-6">
-                        <img class="img-fluid" src="img/quote_icon.svg" alt="">
-
-                        <h2>Brands of The Future Are Brands That Build,</h2>
-                    </div>
-
-                    <div class="col-6">
-
-                        <div>
-                            <hr align="left">
-
-                        </div>
+        </div>
+    </section>
 
 
-                        <p>
-                            Brands that champion strong communities, shape valuable personalities &
-                            promote the dignity of communities they serve.
-                        </p>
-                    </div>
+    <!-- BRAND TENETS  -->
+    <section class="bt-sec">
+        <div class="container">
+            <a class="b-tenets d-block">
+                <img src="img/brandtenets-tab.jpg" class="img-fluid" alt="">
+
+                <img src="img/brandtenets-icon.svg" class="img-fluid bt-icon" alt="">
+
+                <div class="bt-text">
+                    BRAND<br>TENETS
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <section class="brands-sec">
+        <div class="container">
+            <div class="row">
+                <div class="col-6">
+                    <img class="img-fluid" src="img/quote_icon.svg" alt="">
+
+                    <h2>Brands of The Future Are Brands That Build,</h2>
                 </div>
 
+                <div class="col-6">
+                    <div class="grey-line"></div>
+                    <p>
+                        Brands that champion strong communities, shape valuable personalities &
+                        promote the dignity of communities they serve.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
 
-                <div class="row bntab">
-                    <div class="col-6">
-                        <img class="img-fluid" src="img/betheo-tab.png" alt="">
-                    </div>
+    <section class="betheo">
+        <div class="container">
+            <div class="row">
+                <div class="col-6">
+                    <img class="img-fluid" src="img/betheo-tab.png" alt="">
+                </div>
 
-                    <div class="col-6">
-
-                        <img class="img-fluid" src="img/nlng-tab.png" alt="">
+                <div class="col-6">
+                    <a class="d-block" href="nlng.html">
+                        <img class="img-fluid" src="img/nlng-tab.jpg" alt="">
                         <img class="p-icon" src="img/project_icon.svg" alt="">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
 
+    <section class="poof-sec">
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <a class="content">
+                        <img class="img-fluid" src="img/poof-tab.jpg" alt="">
 
+                        <img class="img-fluid p-icon" src="img/books-icon.svg" alt="">
+
+                        <p class="p-link text-center">GET <br> BOOK</p>
+
+                        <p class="p-text1">On <span>Nigeria</span></p>
+
+                        <h2 class="p-text2">
+                            Pictures Of<br>Our Future:
+                        </h2>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="icons">
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <div class="row mt-4">
+                        <div class="col-12 d-flex justify-content-between my-auto">
+                            <img class="img-fluid m-auto" src="img/design-icon.svg" alt="">
+                            <img class="img-fluid m-auto" src="img/instagram-icon.svg" alt="">
+                        </div>
+                    </div>
+
+                    <div class="row mt-5">
+                        <div class="col-12 d-flex justify-content-between my-auto">
+                            <img class="img-fluid my-auto mx-auto" src="img/muse-icon.svg" alt="">
+                            <img class="img-fluid my-auto mx-auto" src="img/free-icon.svg" alt="">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <a class="d-block" href="medplus.html">
+                        <img class="img-fluid" src="./img/medplus-tab.jpg" alt="">
+                        <img class="p-icon" src="img/project_icon.svg" alt="">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="castles-ncdc">
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <a class="d-block" href="castles.html">
+                        <img class="img-fluid" src="./img/castles-tab.jpg" alt="">
+                        <img class="p-icon left" src="img/project_icon.svg" alt="">
+                    </a>
+                </div>
+
+                <div class="col">
+                    <a class="d-block" href="ncdc.html">
+                        <img class="img-fluid" src="./img/ncdc-tab.jpg" alt="">
+                        <img class="p-icon" src="img/project_icon.svg" alt="">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="piner-bijou">
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <div class="content left">
+                        <img class="logo" src="./img/piner-icon.svg" alt="">
+
+                        <h2>Finding all the right places</h2>
+
+                        <img class="img-fluid banner" src="./img/piner-tab-image.png" alt="">
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="content right">
+                        <img class="logo" src="./img/bijou-logo.svg" alt="">
+
+                        <h2>Future forward spaces</h2>
+
+                        <img class="img-fluid" src="./img/bijou-tab.jpg" alt="">
                     </div>
                 </div>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <section class="poof-sec pt-5">
-            <div class="container">
-                <div class="row get">
-
-
-                    <img class="img-fluid" src="img/poof-tab.jpg" alt="">
-
-                    <img class="img-fluid p-icon" src="img/books-icon.svg" alt="">
-
-
-
-                    <a class="p-link text-center" href="#">GET <br> BOOK</a>
-
-
-
-                    <p class="p-text1">On <span>Nigeria</span></p>
-                    <h2 class="p-text2">
-                        Pictures Of Our Future:
-                    </h2>
-
-
+    <section class="write-design">
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <div class="content left">
+                        <h2>WRITE<br>ME</h2>
+                        <img class="icon" src="./img/writeme-icon.svg" alt="">
+                    </div>
                 </div>
 
-
-
+                <div class="col">
+                    <div class="content right">
+                        <h2>DESIGN<br>SHOP</h2>
+                        <img class="icon" src="./img/designshop-icon.svg" alt="">
+                    </div>
+                </div>
             </div>
+        </div>
+    </section>
 
-
-        </section>
-
-
-        <section class="pt-5">
-            <div class="container">
-                <div class="row">
-
-                    <!-- FIRST ROW  -->
-                    <div class="row">
-                        <!-- FIRST COLUMN  -->
-                        <div class="col-6">
-                            <div class="row">
-                                <div class="col-12 d-flex justify-content-between my-auto">
-                                    <img class="img-fluid m-auto" src="img/design-icon.svg" alt="">
-                                    <img class="img-fluid m-auto" src="img/instagram-icon.svg" alt="">
-                                </div>
-                            </div>
-
-                            <div class="row">
-                                <div class="col-12 d-flex justify-content-between my-auto">
-                                    <img class="img-fluid my-auto mx-auto" src="img/muse-icon.svg" alt="">
-                                    <img class="img-fluid my-auto mx-auto" src="img/free-icon.svg" alt="">
-                                </div>
-                            </div>
-
-
-                        </div>
-
-                        <!-- SECOND COLUMN  -->
-                        <div class="col-6">
-
-                        </div>
-
-
-
-                    </div>
-
-                    <!-- SECOND COLUMN  -->
-                    <div class="col-6">
-                    </div>
-
-                    <!-- SECOND ROW  -->
-                    <div class="row">
-                        <div class="col-6"></div>
-                        <div class="col-6"></div>
-                    </div>
-
+    <section class="belief">
+        <div class="container">
+            <div class="row">
+                <div class="col-10">
+                    <p>
+                        I believe that design has the power to lift people's minds and galvanise communities towards collective prosperity.
+                    </p>
+                    <img class="globe" src="./img/globe.png" alt="">
                 </div>
+            </div>
+        </div>
+    </section>
 
-        </section>
+    <footer>
+        <p>Copyright &copy; 2021. Steve Dubs</p>
 
+        <p><a href="#">TOP</a></p>
+    </footer>
+</main>
 
-    </main>
-
-    <!-- Add your site or application content here -->
-    <script src="js/vendor/modernizr-3.11.2.min.js"></script>
-    <script src="js/plugins.js"></script>
-    <script src="./modules/bootstrap/js/bootstrap.min.js"></script>
-    <script src="js/main.js"></script>
+<!-- Add your site or application content here -->
+<script src="js/vendor/modernizr-3.11.2.min.js"></script>
+<script src="js/plugins.js"></script>
+<script src="./node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+<script src="js/main.js"></script>
 </body>
 
 </html>

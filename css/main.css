@@ -251,7 +251,7 @@ main {
   background: white;
   max-width: 540px;
   margin: 0 auto;
-  padding: 0 15px;
+  padding: 30px 15px;
 }
 
 a {
@@ -265,23 +265,16 @@ a:hover {
 }
 
 h2 {
-  font-family: "neuemachina" !important;
+  font-family: "neuemachina";
   font-weight: bold;
 }
 
 h1 {
-  font-family: "neuemachina" !important;
   font-size: 48px;
-  text-align: center;
 }
 
 h2 {
-  font-size: 52px;
-}
-@media (max-width: 767px) {
-  h2 {
-    font-size: 30px;
-  }
+  font-size: 24px;
 }
 
 h3 {
@@ -302,9 +295,308 @@ h5 {
   font-size: 18px;
 }
 
+section.head h2 {
+  margin-bottom: 0;
+}
+section.head .read {
+  position: relative;
+  top: 5%;
+}
+section.head .read .r-icon {
+  position: absolute;
+  height: 80px;
+  left: 15px;
+  bottom: 135px;
+}
+section.head .read .r-link {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  letter-spacing: 10px;
+  text-decoration: none;
+  font-weight: 500;
+  color: white;
+  line-height: 1;
+}
+section.head .about {
+  position: relative;
+}
+section.head .about .a-icon {
+  position: absolute;
+  height: 80px;
+  right: 15px;
+  bottom: 135px;
+}
+section.head .about .a-link {
+  position: absolute;
+  top: 76%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  letter-spacing: 10px;
+  text-decoration: none;
+  font-weight: 500;
+  color: white;
+  line-height: 1;
+}
+section.glo-sec .global {
+  position: relative;
+  margin-top: 30px;
+}
+section.glo-sec .global .g-icon {
+  position: absolute;
+  height: 80px;
+  left: 18px;
+  top: 15px;
+}
+section.glo-sec .global div.text {
+  position: absolute;
+  bottom: 20px;
+  margin-left: 16px;
+}
+section.glo-sec .global div.text p {
+  color: #010864;
+}
+section.glo-sec .global div.text div h2 {
+  font-size: 60px;
+  margin-bottom: 0;
+  line-height: 0.8;
+  color: white;
+  width: 68%;
+}
+section.glo-sec .global div.text div p {
+  display: flex;
+  color: white;
+  justify-content: center;
+  align-items: center;
+  line-height: 0.8;
+  font-weight: 500;
+  letter-spacing: 8px;
+  font-size: 20px;
+  margin-bottom: 0;
+}
+section.bt-sec {
+  margin-top: 30px;
+}
+section.bt-sec .b-tenets {
+  position: relative;
+}
+section.bt-sec .b-tenets .bt-icon {
+  position: absolute;
+  width: 64px;
+  left: 18px;
+  top: 15px;
+}
+section.bt-sec .b-tenets .bt-text {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  color: white;
+  font-weight: 500;
+  font-size: 24px;
+  text-align: center;
+  line-height: 0.8;
+  letter-spacing: 8px;
+  right: 40px;
+}
+section.brands-sec {
+  margin-top: 40px;
+  padding: 0 20px;
+}
+section.brands-sec h2 {
+  margin-top: 30px;
+  font-size: 30px;
+  color: #321acc;
+}
+section.brands-sec .grey-line {
+  height: 7px;
+  width: 100px;
+  background: #E6E6E6;
+  margin-left: 10px;
+  border-radius: 5px;
+  margin-bottom: 30px;
+}
+section.brands-sec p {
+  color: #321acc;
+  font-size: 18px;
+  padding-left: 10px;
+  line-height: 1.4;
+}
+section.betheo {
+  position: relative;
+  margin-top: 20px;
+}
+section.betheo .p-icon {
+  position: absolute;
+  right: 30px;
+  top: 20px;
+}
+section.poof-sec {
+  margin-top: 30px;
+}
+section.poof-sec .content {
+  position: relative;
+  display: block;
+}
+section.poof-sec .content .p-icon {
+  position: absolute;
+  height: 80px;
+  left: 18px;
+  top: 20px;
+}
+section.poof-sec .content .p-link {
+  position: absolute;
+  top: 120px;
+  left: 80px;
+  letter-spacing: 8px;
+  text-decoration: none;
+  font-weight: 500;
+  line-height: 0.8;
+  font-size: 18px;
+  color: white;
+}
+section.poof-sec .content .p-text1 {
+  position: absolute;
+  top: 350px;
+  left: 18px;
+  color: #321acc;
+}
+section.poof-sec .content .p-text1 span {
+  font-weight: bold;
+}
+section.poof-sec .content .p-text2 {
+  position: absolute;
+  top: 385px;
+  left: 18px;
+  font-size: 54px;
+  line-height: 0.8;
+  color: white;
+}
+section.icons {
+  margin-top: 30px;
+  position: relative;
+}
+section.icons .p-icon {
+  position: absolute;
+  right: 30px;
+  top: 20px;
+}
+section.castles-ncdc {
+  position: relative;
+  margin-top: 30px;
+}
+section.castles-ncdc .p-icon {
+  position: absolute;
+  right: 30px;
+  top: 20px;
+}
+section.castles-ncdc .p-icon.left {
+  right: auto;
+  left: 30px;
+}
+section.piner-bijou {
+  margin-top: 30px;
+}
+section.piner-bijou .content {
+  position: relative;
+  text-align: right;
+  border-radius: 20px;
+  padding: 15px;
+  height: 100%;
+  overflow: hidden;
+}
+section.piner-bijou .content .logo {
+  position: absolute;
+  top: 20px;
+}
+section.piner-bijou .content h2 {
+  font-weight: normal;
+  font-size: 32px;
+  line-height: 1;
+  margin: 120px 0 60px;
+}
+section.piner-bijou .content.left {
+  background: #321acc;
+  text-align: left;
+}
+section.piner-bijou .content.left .logo {
+  left: 20px;
+}
+section.piner-bijou .content.left h2 {
+  color: white;
+}
+section.piner-bijou .content.left img.banner {
+  position: absolute;
+  bottom: 11px;
+  left: -3px;
+  scale: 1.12;
+}
+section.piner-bijou .content.right {
+  border: 2px solid #321acc;
+}
+section.piner-bijou .content.right .logo {
+  right: 20px;
+}
+section.piner-bijou .content.right h2 {
+  color: #321acc;
+}
+section.write-design {
+  margin-top: 30px;
+}
+section.write-design .content {
+  height: 230px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  border-radius: 20px;
+}
+section.write-design .content h2 {
+  text-align: center;
+  font-weight: 500;
+  margin-bottom: 0;
+  letter-spacing: 8px;
+  line-height: 0.9;
+  color: #321acc;
+}
+section.write-design .content .icon {
+  position: absolute;
+  top: 20px;
+  height: 32px;
+  left: 20px;
+}
+section.write-design .content.left {
+  box-shadow: 0px 0px 10px 5px rgba(68, 68, 68, 0.1);
+}
+section.write-design .content.right {
+  background: url("../img/designshop-tab.jpg") no-repeat center;
+  background-size: cover;
+}
+section.write-design .content.right .icon {
+  left: auto;
+  right: 20px;
+}
+section.belief {
+  margin-top: 75px;
+  position: relative;
+}
+section.belief p {
+  color: #321acc;
+  font-size: 30px;
+  line-height: 1;
+}
+section.belief .globe {
+  position: absolute;
+  top: -40px;
+  right: 10px;
+  height: 70px;
+}
+section.about-pic {
+  margin-top: 30px;
+}
 section.about-pic .abt-me-img {
   position: relative;
-  border-radius: 15px;
+  border-radius: 20px;
 }
 section.about-pic .abt-me-img .color-strip {
   position: absolute;
@@ -313,40 +605,55 @@ section.about-pic .abt-me-img .color-strip {
   transform: translate(-50%, -50%);
 }
 section.about-brand {
-  margin-top: 20px;
+  margin-top: 30px;
 }
 section.about-brand .abt-brd {
-  background-color: #3300cc;
+  background-color: #321acc;
   display: flex;
   justify-content: space-between;
-  border-radius: 15px;
-  padding: 15px;
+  border-radius: 20px;
+  padding: 30px 20px 20px;
   color: #fff;
 }
 section.about-brand .abt-brd .brnd-txt {
-  font-size: 48px;
-  font-weight: 900;
-  line-height: 48px;
+  font-size: 60px;
+  font-weight: bold;
+  line-height: 0.8;
+  margin-bottom: 15px;
+  letter-spacing: -2px;
 }
-section.about-brand .abt-brd span {
-  font-weight: 700;
+section.about-brand .abt-brd p {
+  margin-bottom: 0;
 }
-section.about-brand .abt-brd .brnd-img {
-  height: 100%;
+section.about-brand .abt-brd p span {
+  font-weight: bold;
+}
+section.about-brand .abt-brd img {
+  position: relative;
+  top: -5px;
 }
 section.about-text-sec {
-  color: #3300cc;
-  margin-top: 40px;
+  color: #321acc;
+  padding: 20px 20px 0;
+  margin-top: 30px;
 }
 section.about-text-sec p {
-  font-size: 20px;
-  font-weight: 900px;
+  font-size: 21px;
 }
-section.all-things .thing-txt {
-  font-size: 58px;
-  font-weight: 900;
-  color: #3300cc;
+section.about-text-sec h3 {
+  font-weight: normal;
+  font-size: 30px;
+}
+section.all-things {
+  padding: 20px;
+}
+section.all-things h2 {
+  font-size: 60px;
+  font-weight: bold;
+  color: #321acc;
   margin-bottom: 48px;
+  letter-spacing: -3px;
+  line-height: 0.8;
 }
 section.all-things .thing {
   position: relative;
@@ -374,54 +681,101 @@ section.all-things .thing .all-img-4 {
   right: 82%;
   z-index: 9;
 }
+section.portfolio-intro {
+  margin-top: 30px;
+  padding: 0 20px;
+}
+section.portfolio-intro h1 {
+  color: #321acc;
+  font-weight: bold;
+  font-size: 60px;
+  margin: 0 0 12px;
+  line-height: 0.9;
+}
+section.portfolio-intro h1 + p {
+  font-size: 21px;
+}
+section.portfolio-intro p {
+  color: #321acc;
+  font-size: 24px;
+  letter-spacing: -1px;
+  line-height: 1.2;
+}
+section.portfolio-intro.medplus h1 + p {
+  margin-top: 36px;
+}
+section.portfolio-intro.nlng p {
+  font-size: 23px;
+}
+section.portfolio-intro.nlng h1 + p {
+  margin-top: 54px;
+}
+section.medplus-desc {
+  margin-top: 40px;
+}
+section.medplus-desc .content {
+  padding: 0 20px;
+}
+section.medplus-desc .content p {
+  color: #321acc;
+  font-size: 18px;
+  line-height: 1.2;
+}
+section.elements {
+  margin-top: 30px;
+}
+section.elements .medplus-logo {
+  padding: 60px;
+}
+section.elements.ncdc p {
+  color: #321acc;
+  font-size: 22px;
+  line-height: 1.2;
+}
+section.elements.ncdc .content {
+  padding: 0 0 20px 20px;
+}
+section.elements.ncdc .content h2 {
+  font-weight: normal;
+  font-size: 30px;
+  margin-top: 35px;
+  margin-bottom: 15px;
+  color: #321acc;
+}
+section.elements.ncdc .content p {
+  font-size: 20px;
+}
+section.elements.nlng .content {
+  position: absolute;
+  width: 45%;
+  right: 15px;
+  text-align: right;
+  top: -12px;
+}
+section.elements.nlng .content small {
+  display: block;
+}
+section.elements.nlng .content h2 {
+  font-weight: normal;
+  font-size: 30px;
+  margin-top: 35px;
+  margin-bottom: 15px;
+  color: #321acc;
+}
+section.elements.nlng .content p {
+  font-size: 20px;
+  color: #321acc;
+  line-height: 1.1;
+}
 section.footr {
-  color: #3300cc;
+  color: #321acc;
   padding: 10px 0;
   margin-top: 20px;
 }
 section.footr .home-link {
   text-decoration: none;
-  color: #3300cc !important;
+  color: #321acc !important;
   font-weight: 900;
-}
-section.head .read {
-  position: relative;
-  top: 5%;
-}
-section.head .read .r-icon {
-  position: absolute;
-  width: 16%;
-  left: 4%;
-  top: 6%;
-}
-section.head .read .r-link {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  letter-spacing: 18px;
-  text-decoration: none;
-  font-weight: 500;
-  letter-spacing: 18px;
-}
-section.head .about {
-  position: relative;
-}
-section.head .about .a-icon {
-  position: absolute;
-  width: 20%;
-  right: 5%;
-  bottom: 32%;
-}
-section.head .about .a-link {
-  position: absolute;
-  top: 71%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  letter-spacing: 18px;
-  text-decoration: none;
-  font-weight: 500;
-  letter-spacing: 18px;
 }
 section hr {
   width: 50%;
@@ -435,7 +789,7 @@ section .bntab {
 }
 section .bntab .home-link {
   text-decoration: none;
-  color: #3300cc !important;
+  color: #321acc !important;
   font-weight: 900;
 }
 
@@ -453,145 +807,6 @@ section .bntab .home-link {
 
 * {
   outline: none !important;
-}
-
-.heading1-b {
-  color: #321acc;
-  font-weight: 700;
-  font-size: 57px;
-  text-align: left !important;
-}
-@media only screen and (max-width: 537px) {
-  .heading1-b {
-    font-size: 52px;
-  }
-}
-@media only screen and (max-width: 481px) {
-  .heading1-b {
-    font-size: 50px;
-  }
-}
-@media only screen and (max-width: 440px) {
-  .heading1-b {
-    font-size: 42px;
-  }
-}
-@media only screen and (max-width: 415px) {
-  .heading1-b {
-    font-size: 38px;
-  }
-}
-@media only screen and (max-width: 388px) {
-  .heading1-b {
-    font-size: 36.2px;
-  }
-}
-@media only screen and (max-width: 375px) {
-  .heading1-b {
-    font-size: 36px;
-  }
-}
-@media only screen and (max-width: 359px) {
-  .heading1-b {
-    font-size: 29px;
-  }
-}
-@media only screen and (max-width: 320px) {
-  .heading1-b {
-    font-size: 25px;
-  }
-}
-@media only screen and (max-width: 280px) {
-  .heading1-b {
-    font-size: 21px;
-  }
-}
-
-.main-text {
-  color: #321acc;
-  font-size: 22px;
-  font-weight: 300;
-  font-family: "neuemachina";
-  line-height: 26px;
-}
-@media only screen and (max-width: 537px) {
-  .main-text {
-    font-size: 19px;
-  }
-}
-@media only screen and (max-width: 481px) {
-  .main-text {
-    font-size: 17px;
-  }
-}
-@media only screen and (max-width: 440px) {
-  .main-text {
-    font-size: 15px;
-  }
-}
-@media only screen and (max-width: 388px) {
-  .main-text {
-    font-size: 14px;
-  }
-}
-@media only screen and (max-width: 375px) {
-  .main-text {
-    font-size: 13px;
-  }
-}
-@media only screen and (max-width: 320px) {
-  .main-text {
-    font-size: 12px;
-  }
-}
-@media only screen and (max-width: 280px) {
-  .main-text {
-    font-size: 9px;
-  }
-}
-
-.padd-1 {
-  padding-top: 13px;
-}
-@media only screen and (max-width: 537px) {
-  .padd-1 {
-    padding-top: 12px;
-  }
-}
-@media only screen and (max-width: 481px) {
-  .padd-1 {
-    padding-top: 13px;
-  }
-}
-@media only screen and (max-width: 440px) {
-  .padd-1 {
-    padding-top: 9px;
-  }
-}
-@media only screen and (max-width: 415px) {
-  .padd-1 {
-    padding-top: 8px;
-  }
-}
-@media only screen and (max-width: 359px) {
-  .padd-1 {
-    padding-top: 5px;
-  }
-}
-@media only screen and (max-width: 320px) {
-  .padd-1 {
-    padding-top: 4.3px;
-  }
-}
-
-.positionr {
-  position: relative;
-}
-
-.positiona {
-  position: absolute;
-  bottom: 8.2px;
-  left: 30px;
 }
 
 .readicon-lg {
@@ -741,6 +956,31 @@ section .bntab .home-link {
   .resp-mb {
     margin-bottom: 15px;
   }
+}
+
+footer {
+  margin: 50px 0 20px;
+  display: flex;
+  padding: 0 15px;
+  justify-content: space-between;
+}
+footer p {
+  color: #321acc;
+  font-size: 16px;
+  letter-spacing: 2px;
+  line-height: 0;
+  margin-bottom: 0;
+}
+footer p a {
+  color: #321acc;
+}
+footer p a:hover {
+  color: #321acc;
+}
+footer p:nth-child(2) {
+  font-weight: bold;
+  font-size: 24px;
+  letter-spacing: 6px;
 }
 
 /*# sourceMappingURL=main.css.map */

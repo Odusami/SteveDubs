@@ -1,121 +1,18 @@
 section {
-
-&.about-pic {
-
-  .abt-me-img {
-    position: relative;
-    border-radius: 15px;
-
-    .color-strip {
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-    }
-  }
-}
-
-&.about-brand {
-  margin-top: 20px;
-
-  .abt-brd {
-    background-color: $blue-main;
-    display: flex;
-    justify-content: space-between;
-    border-radius: 15px;
-    padding: 15px;
-    color: #fff;
-
-    .brnd-txt {
-      font-size: 48px;
-      font-weight: 900;
-      line-height: 48px;
-    }
-
-    span {
-      font-weight: 700;
-    }
-
-    .brnd-img {
-      height: 100%;
-    }
-  }
-}
-
-&.about-text-sec {
-  color: $blue-main;
-  margin-top: 40px;
-
-  p {
-    font-size: 20px;
-    font-weight: 900px;
-  }
-}
-
-&.all-things {
-
-  .thing-txt {
-    font-size: 58px;
-    font-weight: 900;
-    color: $blue-main;
-    margin-bottom: 48px;
-  }
-
-  .thing {
-    position: relative;
-
-    .all-img-1 {
-      position: relative;
-      top: 0%;
-      left: 0%;
-      z-index: 9;
-    }
-
-    .all-img-2 {
-      position: absolute;
-      top: -31px;
-      left: 17%;
-    }
-
-    .all-img-3 {
-      position: absolute;
-      top: -13%;
-      left: 33%;
-      z-index: 9;
-    }
-
-    .all-img-4 {
-      position: absolute;
-      bottom: 5%;
-      right: 82%;
-      z-index: 9;
-    }
-  }
-}
-
-&.footr {
-  color: $blue-main;
-  padding: 10px 0;
-  margin-top: 20px;
-
-  .home-link {
-    text-decoration: none;
-    color: $blue-main !important;
-    font-weight: 900;
-  }
-}
-
-
   &.head {
+    h2 {
+      margin-bottom: 0;
+    }
+
     .read {
       position: relative;
       top: 5%;
 
       .r-icon {
         position: absolute;
-        width: 16%;
-        left: 4%;
-        top: 6%;
+        height: 80px;
+        left: 15px;
+        bottom: 135px;
       }
 
       .r-link {
@@ -123,21 +20,11 @@ section {
         top: 50%;
         left: 50%;
         transform: translate(-50%, -50%);
-        letter-spacing: 18px;
+        letter-spacing: 10px;
         text-decoration: none;
-
         font-weight: 500;
-
-        letter-spacing: 18px;
-
-        // @media only screen and (max-width: $tablet_width) {
-        //   letter-spacing: 7px;
-        // }
-
-        // @media only screen and (max-width: 341px) {
-        //   letter-spacing: 7px;
-        // }
-
+        color: white;
+        line-height: 1;
       }
     }
 
@@ -146,42 +33,568 @@ section {
 
       .a-icon {
         position: absolute;
-        width: 20%;
-        right: 5%;
-        bottom: 32%;
+        height: 80px;
+        right: 15px;
+        bottom: 135px;
       }
 
       .a-link {
         position: absolute;
-        top: 71%;
+        top: 76%;
         left: 50%;
         transform: translate(-50%, -50%);
-        letter-spacing: 18px;
+        letter-spacing: 10px;
         text-decoration: none;
-
         font-weight: 500;
-
-        letter-spacing: 18px;
-
-        // @media only screen and (max-width: $tablet_width) {
-        //   letter-spacing: 7px;
-        // }
-
-        // @media only screen and (max-width: 341px) {
-        //   letter-spacing: 7px;
-        // }
-
-
+        color: white;
+        line-height: 1;
       }
-
-
-
     }
   }
-  
-  
-  
-  
+
+  &.glo-sec {
+    .global {
+      position: relative;
+      margin-top: 30px;
+
+      .g-icon {
+        position: absolute;
+        height: 80px;
+        left: 18px;
+        top: 15px;
+      }
+
+      div.text {
+        position: absolute;
+        bottom: 20px;
+        margin-left: 16px;
+
+        p {
+          color: #010864;
+        }
+
+        div {
+          h2 {
+            font-size: 60px;
+            margin-bottom: 0;
+            line-height: 0.8;
+            color: white;
+            width: 68%;
+          }
+
+          p {
+            display: flex;
+            color: white;
+            justify-content: center;
+            align-items: center;
+            line-height: .8;
+            font-weight: 500;
+            letter-spacing: 8px;
+            font-size: 20px;
+            margin-bottom: 0;
+          }
+        }
+
+      }
+    }
+  }
+
+  &.bt-sec {
+    margin-top: 30px;
+
+    .b-tenets {
+      position: relative;
+
+      .bt-icon {
+        position: absolute;
+        width: 64px;
+        left: 18px;
+        top: 15px;
+      }
+
+      .bt-text {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        color: white;
+        font-weight: 500;
+        font-size: 24px;
+        text-align: center;
+        line-height: .8;
+        letter-spacing: 8px;
+        right: 40px;
+      }
+    }
+  }
+
+  &.brands-sec {
+    margin-top: 40px;
+    padding: 0 20px;
+
+    h2 {
+      margin-top: 30px;
+      font-size: 30px;
+      color: $blue;
+    }
+
+    .grey-line {
+      height: 7px;
+      width: 100px;
+      background: #E6E6E6;
+      margin-left: 10px;
+      border-radius: 5px;
+      margin-bottom: 30px;
+    }
+
+    p {
+      color: $blue;
+      font-size: 18px;
+      padding-left: 10px;
+      line-height: 1.4;
+    }
+  }
+
+  &.betheo {
+    position: relative;
+    margin-top: 20px;
+
+    .p-icon {
+      position: absolute;
+      right: 30px;
+      top: 20px;
+    }
+  }
+
+  &.poof-sec {
+    margin-top: 30px;
+
+    .content {
+      position: relative;
+      display: block;
+
+      .p-icon {
+        position: absolute;
+        height: 80px;
+        left: 18px;
+        top: 20px;
+      }
+
+      .p-link {
+        position: absolute;
+        top: 120px;
+        left: 80px;
+        letter-spacing: 8px;
+        text-decoration: none;
+        font-weight: 500;
+        line-height: .8;
+        font-size: 18px;
+        color: white;
+      }
+
+      .p-text1 {
+        position: absolute;
+        top: 350px;
+        left: 18px;
+        color: $blue;
+
+        span {
+          font-weight: bold;
+        }
+      }
+
+      .p-text2 {
+        position: absolute;
+        top: 385px;
+        left: 18px;
+        font-size: 54px;
+        line-height: .8;
+        color: white;
+      }
+    }
+  }
+
+  &.icons {
+    margin-top: 30px;
+    position: relative;
+
+    .p-icon {
+      position: absolute;
+      right: 30px;
+      top: 20px;
+    }
+  }
+
+  &.castles-ncdc {
+    position: relative;
+    margin-top: 30px;
+
+    .p-icon {
+      position: absolute;
+      right: 30px;
+      top: 20px;
+
+      &.left {
+        right: auto;
+        left: 30px;
+      }
+    }
+  }
+
+  &.piner-bijou {
+    margin-top: 30px;
+
+    .content {
+      position: relative;
+      text-align: right;
+      border-radius: 20px;
+      padding: 15px;
+      height: 100%;
+      overflow: hidden;
+
+      .logo {
+        position: absolute;
+        top: 20px;
+      }
+
+      h2 {
+        font-weight: normal;
+        font-size: 32px;
+        line-height: 1;
+        margin: 120px 0 60px;
+      }
+
+      &.left {
+        background: $blue;
+        text-align: left;
+
+        .logo {
+          left: 20px;
+        }
+
+        h2 {
+          color: white;
+        }
+
+        img.banner {
+          position: absolute;
+          bottom: 11px;
+          left: -3px;
+          scale: 1.12;
+        }
+      }
+
+      &.right {
+        border: 2px solid $blue;
+
+        .logo {
+          right: 20px;
+        }
+
+        h2 {
+          color: $blue;
+        }
+      }
+    }
+  }
+
+  &.write-design {
+    margin-top: 30px;
+
+    .content {
+      height: 230px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      border-radius: 20px;
+
+      h2 {
+        text-align: center;
+        font-weight: 500;
+        margin-bottom: 0;
+        letter-spacing: 8px;
+        line-height: .9;
+        color: $blue;
+      }
+
+      .icon {
+        position: absolute;
+        top: 20px;
+        height: 32px;
+        left: 20px;
+      }
+
+      &.left {
+        box-shadow: 0px 0px 10px 5px rgba(#444, .1);
+      }
+
+      &.right {
+        background: url("../img/designshop-tab.jpg") no-repeat center;
+        background-size: cover;
+
+        .icon {
+          left: auto;
+          right: 20px;
+        }
+      }
+    }
+  }
+
+  &.belief {
+    margin-top: 75px;
+    position: relative;
+
+    p {
+      color: $blue;
+      font-size: 30px;
+      line-height: 1;
+    }
+
+    .globe {
+      position: absolute;
+      top: -40px;
+      right: 10px;
+      height: 70px;
+    }
+  }
+
+  &.about-pic {
+    margin-top: 30px;
+
+    .abt-me-img {
+      position: relative;
+      border-radius: 20px;
+
+      .color-strip {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+      }
+    }
+  }
+
+  &.about-brand {
+    margin-top: 30px;
+
+    .abt-brd {
+      background-color: $blue;
+      display: flex;
+      justify-content: space-between;
+      border-radius: 20px;
+      padding: 30px 20px 20px;
+      color: #fff;
+
+      .brnd-txt {
+        font-size: 60px;
+        font-weight: bold;
+        line-height: .8;
+        margin-bottom: 15px;
+        letter-spacing: -2px;
+      }
+
+      p{
+        margin-bottom: 0;
+
+        span{
+          font-weight: bold;
+        }
+      }
+
+      img{
+        position: relative;
+        top: -5px;
+      }
+    }
+  }
+
+  &.about-text-sec {
+    color: $blue;
+    padding: 20px 20px 0;
+    margin-top: 30px;
+
+    p {
+      font-size: 21px;
+    }
+
+    h3{
+      font-weight: normal;
+      font-size: 30px;
+    }
+  }
+
+  &.all-things {
+    padding: 20px;
+
+    h2{
+      font-size: 60px;
+      font-weight: bold;
+      color: $blue;
+      margin-bottom: 48px;
+      letter-spacing: -3px;
+      line-height: .8;
+    }
+
+    .thing {
+      position: relative;
+
+      .all-img-1 {
+        position: relative;
+        top: 0%;
+        left: 0%;
+        z-index: 9;
+      }
+
+      .all-img-2 {
+        position: absolute;
+        top: -31px;
+        left: 17%;
+      }
+
+      .all-img-3 {
+        position: absolute;
+        top: -13%;
+        left: 33%;
+        z-index: 9;
+      }
+
+      .all-img-4 {
+        position: absolute;
+        bottom: 5%;
+        right: 82%;
+        z-index: 9;
+      }
+    }
+  }
+
+  &.portfolio-intro{
+    margin-top: 30px;
+    padding: 0 20px;
+
+    h1{
+      color: $blue;
+      font-weight: bold;
+      font-size: 60px;
+      margin: 0 0 12px;
+      line-height: .9;
+
+      + p{
+        font-size: 21px;
+      }
+    }
+
+    p{
+      color: $blue;
+      font-size: 24px;
+      letter-spacing: -1px;
+      line-height: 1.2;
+    }
+
+    &.medplus{
+      h1 + p{
+        margin-top: 36px;
+      }
+    }
+
+    &.nlng{
+      p{
+        font-size: 23px;
+      }
+
+      h1 + p{
+        margin-top: 54px;
+      }
+    }
+  }
+
+  &.medplus-desc{
+    margin-top: 40px;
+
+    .content{
+      padding: 0 20px;
+
+      p{
+        color: $blue;
+        font-size: 18px;
+        line-height: 1.2;
+      }
+    }
+  }
+
+  &.elements{
+    margin-top: 30px;
+
+    .medplus-logo{
+      padding: 60px;
+    }
+
+    &.ncdc{
+      p{
+        color: $blue;
+        font-size: 22px;
+        line-height: 1.2;
+      }
+
+      .content{
+        padding: 0 0 20px 20px;
+        h2{
+          font-weight: normal;
+          font-size: 30px;
+          margin-top: 35px;
+          margin-bottom: 15px;
+          color: $blue;
+        }
+
+        p{
+          font-size: 20px;
+        }
+
+      }
+    }
+
+    &.nlng{
+      .content{
+        position: absolute;
+        width: 45%;
+        right: 15px;
+        text-align: right;
+        top: -12px;
+
+        small{
+          display: block;
+        }
+
+        h2{
+          font-weight: normal;
+          font-size: 30px;
+          margin-top: 35px;
+          margin-bottom: 15px;
+          color: $blue;
+        }
+
+        p{
+          font-size: 20px;
+          color: $blue;
+          line-height: 1.1;
+        }
+
+      }
+    }
+  }
+
+  &.footr {
+    color: $blue;
+    padding: 10px 0;
+    margin-top: 20px;
+
+    .home-link {
+      text-decoration: none;
+      color: $blue !important;
+      font-weight: 900;
+    }
+  }
+
+
   hr {
     width: 50%;
     border-radius: 20px;
@@ -191,16 +604,15 @@ section {
     height: 8px;
     background-color: #E6E6E6;
   }
-  
-  
+
+
   .bntab {
     position: relative;
-  
-  
-    
+
+
     .home-link {
       text-decoration: none;
-      color: $blue-main !important;
+      color: $blue !important;
       font-weight: 900;
     }
   }
