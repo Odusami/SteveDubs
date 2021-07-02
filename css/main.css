@@ -1,4 +1,16 @@
 @font-face {
+  font-family: "NeueMachina";
+  src: url(../fonts/NeueMachina-Regular.otf) format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: "NeueMachina";
+  src: url(../fonts/NeueMachina-Ultrabold.otf) format("truetype");
+  font-weight: 500;
+  font-style: bold;
+}
+@font-face {
   font-family: "Quicksand-Bold";
   src: url(../../fonts/Quicksand-Bold.otf) format("truetype");
   font-weight: normal;
@@ -255,7 +267,7 @@ a:hover {
 }
 
 h2 {
-  font-family: "Chivo", sans-serif;
+  font-family: "neuemachina";
   font-weight: bold;
 }
 
@@ -306,10 +318,12 @@ section.head .read .r-link {
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
-  letter-spacing: 18px;
+  letter-spacing: 8px;
   text-decoration: none;
-  font-weight: 500;
-  letter-spacing: 18px;
+  font-family: "neuemachina";
+  font-size: 24px;
+  font-weight: 700;
+  color: #fff;
 }
 @media only screen and (max-width: 768px) {
   section.head .read .r-link {
@@ -332,13 +346,15 @@ section.head .about .a-icon {
 }
 section.head .about .a-link {
   position: absolute;
-  top: 71%;
+  top: 75%;
   left: 50%;
   transform: translate(-50%, -50%);
-  letter-spacing: 18px;
+  letter-spacing: 8px;
   text-decoration: none;
+  font-family: "neuemachina";
+  font-size: 24px;
+  color: #fff;
   font-weight: 500;
-  letter-spacing: 18px;
 }
 @media only screen and (max-width: 768px) {
   section.head .about .a-link {
@@ -355,7 +371,7 @@ section.glo-sec .global {
 }
 section.glo-sec .global .g-icon {
   position: absolute;
-  width: 16%;
+  width: 10%;
   left: 4%;
   top: 6%;
 }
@@ -364,6 +380,7 @@ section.glo-sec .global .g-text1 {
   top: 50%;
   left: 2.8%;
   color: #08086A;
+  font-family: "neuemachina";
 }
 section.glo-sec .global .g-text1 span {
   font-weight: bold;
@@ -372,6 +389,7 @@ section.glo-sec .global .g-text2 {
   position: absolute;
   top: 77%;
   transform: translate(2.5%, -50%);
+  color: white;
 }
 section.glo-sec .global .g-text2 h2 {
   line-height: 0.8;
@@ -380,6 +398,10 @@ section.glo-sec .global .g-text2 a {
   text-decoration: none;
   line-height: 0.8;
   letter-spacing: 5px;
+  font-family: "neuemachina";
+  font-size: 24px;
+  color: #fff;
+  font-weight: 500;
 }
 section.bt-sec .b-tenets {
   position: relative;
@@ -395,11 +417,17 @@ section.bt-sec .b-tenets .bt-text {
   top: 50%;
   left: 50%;
   transform: translate(50%, -50%);
+  font-family: "neuemachina";
+  text-align: center;
 }
 section.bt-sec .b-tenets .bt-text a {
   text-decoration: none;
   line-height: 0.8;
   letter-spacing: 5px;
+  font-family: "neuemachina";
+  font-size: 24px;
+  color: #fff;
+  font-weight: 500;
 }
 section.brands-sec hr {
   width: 50%;
@@ -407,6 +435,10 @@ section.brands-sec hr {
   border: none;
   height: 8px;
   background-color: #E6E6E6;
+}
+section.brands-sec h2 {
+  font-size: 32px;
+  color: #3300CC;
 }
 section.brands-sec .bntab {
   position: relative;
@@ -416,24 +448,31 @@ section.brands-sec .bntab .p-icon {
   right: 10%;
   top: 10%;
 }
+section.brands-sec p {
+  font-family: "neuemachina";
+  color: #3300CC;
+}
 section.poof-sec .get {
   position: relative;
 }
 section.poof-sec .get .p-icon {
   position: absolute;
-  width: 16%;
+  width: 10%;
   left: 4%;
   top: 6%;
 }
 section.poof-sec .get .p-link {
   position: absolute;
-  top: 33%;
-  left: 33%;
+  top: 25%;
+  left: 25%;
   transform: translate(-50%, -50%);
-  letter-spacing: 18px;
   text-decoration: none;
+  font-family: "neuemachina";
+  line-height: 0.8;
+  letter-spacing: 5px;
+  font-size: 24px;
+  color: #fff;
   font-weight: 500;
-  letter-spacing: 18px;
 }
 @media only screen and (max-width: 768px) {
   section.poof-sec .get .p-link {
@@ -447,8 +486,10 @@ section.poof-sec .get .p-link {
 }
 section.poof-sec .get .p-text1 {
   position: absolute;
-  bottom: 21%;
+  bottom: 22%;
   left: 3.5%;
+  font-family: "neuemachina";
+  color: #3300CC;
 }
 section.poof-sec .get .p-text1 span {
   font-weight: bold;
@@ -457,6 +498,7 @@ section.poof-sec .get .p-text2 {
   position: absolute;
   bottom: 0;
   left: 3%;
+  color: #fff;
 }
 section.pic-sec .pic {
   position: relative;
@@ -466,11 +508,18 @@ section.pic-sec .pic .p-icon {
   right: 10%;
   top: 10%;
 }
+section.pin-sec {
+  font-family: "neuemachina";
+}
 section.pin-sec .purple {
   background-color: #fff;
   border: 3px solid #3300CC;
   position: relative;
   border-radius: 20px;
+}
+section.pin-sec .purple h3 {
+  font-weight: 200 !important;
+  color: #3300CC;
 }
 section.pin-sec .purple .bijou {
   padding: 8px 120px;
@@ -480,8 +529,63 @@ section.pin-sec .blue {
   position: relative;
   border-radius: 20px;
 }
+section.pin-sec .blue h3 {
+  font-weight: 200 !important;
+  color: #fff;
+}
 section.pin-sec .blue .piner {
-  padding: 8px 10px;
+  padding: 20px 10px;
+}
+section.write-sec .desi {
+  position: relative;
+  height: 100%;
+  width: 100%;
+  box-shadow: 0px 11px 35px 14px rgba(0, 71, 82, 0.1);
+  border-radius: 20px;
+}
+section.write-sec .desi .d-icon {
+  position: absolute;
+  left: 10%;
+  top: 10%;
+}
+section.write-sec .desi .d-link {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  letter-spacing: 8px;
+  text-decoration: none;
+  font-family: "neuemachina";
+  text-align: center;
+  vertical-align: middle;
+  color: #3300CC;
+  font-weight: 700;
+}
+section.write-sec .writ {
+  position: relative;
+}
+section.write-sec .writ .w-icon {
+  position: absolute;
+  right: 10%;
+  top: 10%;
+}
+section.write-sec .writ .w-link {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  letter-spacing: 8px;
+  text-decoration: none;
+  font-family: "neuemachina";
+  text-align: center;
+  color: #3300CC;
+  font-weight: 700;
+}
+section.info h3 {
+  font-family: "neuemachina";
+  color: #3300CC;
+  font-weight: 200;
+  font-size: 1.75rem;
 }
 
 .h-100 {
@@ -498,6 +602,19 @@ section.pin-sec .blue .piner {
 
 * {
   outline: none !important;
+}
+
+footer p {
+  font-family: "neuemachina";
+  color: #3300CC;
+  letter-spacing: 2px;
+}
+footer a {
+  font-family: "neuemachina";
+  color: #3300CC;
+  letter-spacing: 2px;
+  font-weight: 700;
+  font-size: 24px;
 }
 
 /*# sourceMappingURL=main.css.map */

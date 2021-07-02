@@ -11,23 +11,43 @@
   }
 }
 
+// @include do-font-face('Quicksand-Bold', 'Quicksand-Bold', '../../fonts/', 'otf', normal, normal);
+@include do-font-face('NeueMachina', 'NeueMachina-Regular', '../fonts/', 'otf', normal, normal);
+@include do-font-face('NeueMachina', 'NeueMachina-Ultrabold', '../fonts/', 'otf', 500, bold);
 @include do-font-face('Quicksand-Bold', 'Quicksand-Bold', '../../fonts/', 'otf', normal, normal);
 
-$chivo:     'Chivo', sans-serif;
-$quicksand: 'Quicksand-Bold', serif;
 
-$ffh        : $chivo;
-$ffh2       : $ffh;
-$ffb        : $ffh;
+
+$neuemachina : 'NeueMachina',
+sans-serif;
+$neuemachina : 'NeueMachina',
+sans-serif;
+
+$ffb: 'neuemachina';
+$ffh: 'neuemachina';
+
+$light : 400;
+$normal : normal;
+$semibold : 500;
+$bold : bold;
+$black-weight : 700;
+
 
 
 // Colors
+$blue-main: #3300cc;
+$red : #E41919;
+$orange: #F05928;
+$grey: #ffffff;
 
 $green: #CDDDE0;
 $black: #1A1A1A;
 $red: #97040C;
 $gold: #CAAB66;
 $dark-gold: #9D8047;
+$blue:  #321acc;
+$white: #ffffff;
+
 
 //  Responsive widths.
 $mobile_width: 600px;

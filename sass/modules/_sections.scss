@@ -17,12 +17,13 @@ section {
                 top: 50%;
                 left: 50%;
                 transform: translate(-50%, -50%);
-                letter-spacing: 18px;
+                letter-spacing: 8px;
                 text-decoration: none;
+                font-family: $ffb;
+                font-size: 24px;
     
-                    font-weight: 500;
-    
-                    letter-spacing: 18px;
+                    font-weight: 700;
+                    color:#fff;
     
                     @media only screen and (max-width: $tablet_width) {
                         letter-spacing: 7px;
@@ -32,6 +33,8 @@ section {
                       }
     
             }
+
+   
         }
 
         .about {
@@ -46,15 +49,16 @@ section {
     
             .a-link {
                 position: absolute;
-                top: 71%;
+                top: 75%;
                 left: 50%;
                 transform: translate(-50%, -50%);
-                letter-spacing: 18px;
+                letter-spacing: 8px;
                 text-decoration: none;
+                font-family: $ffb;
+                font-size: 24px;
+                color: #fff;
     
                     font-weight: 500;
-    
-                    letter-spacing: 18px;
     
                     @media only screen and (max-width: $tablet_width) {
                         letter-spacing: 7px;
@@ -79,7 +83,7 @@ section {
 
             .g-icon {
                 position: absolute;
-                width: 16%;
+                width: 10%;
                 left: 4%;
                 top: 6%;
             }
@@ -90,6 +94,7 @@ section {
                 left: 2.8%;
                 // font-size: 10px;
                 color: #08086A;
+                font-family: $ffb;
 
                 span {
                     font-weight: bold;
@@ -104,6 +109,7 @@ section {
                 transform: translate(2.5%, -50%);
                 // letter-spacing: 18px;
                 // text-decoration: none;
+                color: white;
 
                 h2 {
                     line-height: 0.8;
@@ -114,6 +120,10 @@ section {
                     text-decoration: none;
                     line-height: 0.8;
                     letter-spacing: 5px;
+                    font-family: $ffb;
+                    font-size: 24px;
+                    color: #fff;
+                    font-weight: 500;
                 }
 
             }
@@ -136,11 +146,17 @@ section {
                 top: 50%;
                 left: 50%;
                 transform: translate(50%, -50%);
+                font-family: $ffb;
+                text-align: center;
 
                 a {
                     text-decoration: none;
                     line-height: 0.8;
                     letter-spacing: 5px;
+                    font-family: $ffb;
+                    font-size: 24px;
+                    color: #fff;
+                    font-weight: 500;
                 }
 
             }
@@ -159,6 +175,11 @@ section {
     background-color: #E6E6E6;
         }
 
+        h2 {
+            font-size: 32px;
+            color: #3300CC;
+        }
+
         .bntab {
             position: relative;
 
@@ -170,6 +191,11 @@ section {
 
             }
         }
+
+        p {
+            font-family: $ffb;
+            color: #3300CC;
+        }
     }
 
     &.poof-sec {
@@ -179,22 +205,28 @@ section {
 
             .p-icon {
                 position: absolute;
-                width: 16%;
+                width: 10%;
                 left: 4%;
                 top: 6%;
             }
 
             .p-link {
                 position: absolute;
-                top: 33%;
-                left: 33%;
+                top: 25%;
+                left: 25%;
                 transform: translate(-50%, -50%);
-                letter-spacing: 18px;
+                // letter-spacing: 18px;
                 text-decoration: none;
+                font-family: $ffb;
+                
+
+               
+                line-height: 0.8;
+                letter-spacing: 5px;
+                font-size: 24px;
+                color: #fff;
     
                     font-weight: 500;
-    
-                    letter-spacing: 18px;
     
                     @media only screen and (max-width: $tablet_width) {
                         letter-spacing: 7px;
@@ -208,8 +240,10 @@ section {
 
             .p-text1 {
                 position: absolute;
-                bottom: 21%;
+                bottom: 22%;
                 left: 3.5%;
+                font-family: $ffb;
+                color: #3300CC;
 
                 span {
                     font-weight: bold;
@@ -221,6 +255,7 @@ section {
                 position: absolute;
                 bottom: 0;
                 left: 3%;
+                color: #fff;
             }
         }
     }
@@ -243,12 +278,19 @@ section {
     }
 
     &.pin-sec {
+        font-family: $ffh;
+       
 
         .purple{
             background-color: #fff;
             border: 3px solid #3300CC;
             position: relative;
             border-radius: 20px;
+
+            h3 {
+                font-weight: 200 !important;
+                color: #3300CC;
+            }
 
             
             .bijou {
@@ -266,6 +308,13 @@ section {
         background-color: #3300CC;
         position: relative;
         border-radius: 20px;
+
+        h3 {
+            font-weight: 200 !important;
+          
+            color: #fff;
+        }
+
     //   }
         // .pin-logo {
          
@@ -276,13 +325,90 @@ section {
                 // width: 16%;
                 // left: 4%;
                 // top: 6%;
-                padding: 8px 10px;
+                padding: 20px 10px;
             }
 
 
         // }
       }
     }
+
+    &.write-sec {
+
+        .desi {
+            position: relative;
+            height: 100%;
+            width: 100%;
+            // box-shadow: 0px 20px 54px rgba(0, 71, 82, 0.1);
+            box-shadow: 0px 11px 35px 14px rgb(0 71 82 / 10%);
+            border-radius: 20px;
+
+
+            .d-icon {
+                position: absolute;
+              
+                    // width: 16%;
+                    left: 10%;
+                    top: 10%;
+            }
+
+            .d-link {
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                letter-spacing: 8px;
+                text-decoration: none;
+                font-family: $ffb;
+                text-align: center;
+                vertical-align: middle;
+               color: #3300CC;
+               font-weight:700;
+                
+            }
+        }
+
+        .writ {
+            position: relative;
+
+            .w-icon {
+                position: absolute;
+              
+                    // width: 16%;
+                    right: 10%;
+                    top: 10%;
+            }
+
+            .w-link {
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                letter-spacing: 8px;
+                text-decoration: none;
+                font-family: $ffb;
+                text-align: center;
+                color: #3300CC;
+                font-weight:700;
+                
+            }
+        }
+
+        
+      
+
+    }
+
+    &.info {
+        h3  {
+            font-family: $ffb;
+                color: #3300CC;
+                font-weight:200;
+                font-size: 1.75rem;
+        }
+    }
+
+
 
 }
 
