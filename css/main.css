@@ -500,7 +500,7 @@ section.piner-bijou {
 section.piner-bijou .content {
   position: relative;
   text-align: right;
-  border-radius: 20px;
+  border-radius: 15px;
   padding: 15px;
   height: 100%;
   overflow: hidden;
@@ -549,7 +549,7 @@ section.write-design .content {
   justify-content: center;
   align-items: center;
   position: relative;
-  border-radius: 20px;
+  border-radius: 15px;
 }
 section.write-design .content h2 {
   text-align: center;
@@ -596,7 +596,7 @@ section.about-pic {
 }
 section.about-pic .abt-me-img {
   position: relative;
-  border-radius: 20px;
+  border-radius: 15px;
 }
 section.about-pic .abt-me-img .color-strip {
   position: absolute;
@@ -611,7 +611,7 @@ section.about-brand .abt-brd {
   background-color: #321acc;
   display: flex;
   justify-content: space-between;
-  border-radius: 20px;
+  border-radius: 15px;
   padding: 30px 20px 20px;
   color: #fff;
 }
@@ -767,6 +767,143 @@ section.elements.nlng .content p {
   color: #321acc;
   line-height: 1.1;
 }
+section.poof-head .logo {
+  height: 100px;
+}
+section.poof-page-sec {
+  position: relative;
+  margin-top: 30px;
+}
+section.poof-page-sec .text-1 {
+  position: absolute;
+  top: 20px;
+  left: 32px;
+  color: #010864;
+  line-height: 1;
+}
+section.poof-page-sec .text-1 span {
+  font-weight: 500;
+}
+section.poof-page-sec .img-1 {
+  position: absolute;
+  bottom: 150px;
+  left: 28px;
+}
+section.poof-page-sec h1 {
+  position: absolute;
+  bottom: 20px;
+  left: 28px;
+  line-height: 0.8;
+  color: white;
+  margin: 0;
+  font-size: 56px;
+}
+section.poof-download {
+  margin-top: 30px;
+  color: #010864;
+  font-size: 32px;
+  line-height: 1;
+}
+section.poof-download p {
+  margin-bottom: 0;
+  padding-left: 10px;
+}
+section.illustration {
+  margin-top: 30px;
+  position: relative;
+}
+section.illustration img.illus-img {
+  position: relative;
+  scale: 1.05;
+}
+section.illustration.two {
+  margin-top: 100px;
+}
+section.illustration.two .label {
+  height: 70px;
+  position: absolute;
+  top: -60px;
+  right: 45px;
+  z-index: 1;
+}
+section.text-header {
+  position: relative;
+  margin-top: 80px;
+}
+section.text-header img {
+  position: absolute;
+  height: 90px;
+  right: 110px;
+  top: -40px;
+}
+section.text-header h2 {
+  color: #321acc;
+  font-size: 54px;
+  line-height: 0.8;
+  padding: 0 20px;
+}
+section.text-desc {
+  margin-top: 50px;
+}
+section.text-desc .columns {
+  columns: 2;
+  color: #321acc;
+}
+section.text-desc .columns p {
+  font-size: 21px;
+}
+section.poof-form {
+  margin-top: 40px;
+}
+section.poof-form form {
+  border: 3px solid #321acc;
+  border-radius: 15px;
+}
+section.poof-form form h2 {
+  font-weight: normal;
+  font-size: 32px;
+  border-bottom: 1px solid #321acc;
+  padding: 15px 15px 10px;
+  color: #321acc;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0;
+}
+section.poof-form form h2 img {
+  height: 36px;
+}
+section.poof-form form div {
+  padding: 20px;
+}
+section.poof-form form div p {
+  color: #321acc;
+  font-size: 18px;
+}
+section.poof-form form div input[type=text], section.poof-form form div input[type=email], section.poof-form form div input[type=submit] {
+  border-radius: 15px;
+  width: 100%;
+  height: 40px;
+  border: 1px solid #321acc;
+  margin-bottom: 20px;
+  background: #D8EBEA;
+  padding-left: 15px;
+  font-size: 18px;
+  color: #010864;
+  text-align: left;
+}
+section.poof-form form div input[type=text]::placeholder, section.poof-form form div input[type=email]::placeholder, section.poof-form form div input[type=submit]::placeholder {
+  color: #010864;
+  opacity: 1;
+}
+section.poof-form form div input[type=submit] {
+  background: #321acc;
+  color: white;
+  font-weight: 500;
+}
+section.share-poster {
+  margin-top: 40px;
+}
 section.footr {
   color: #321acc;
   padding: 10px 0;
@@ -779,7 +916,7 @@ section.footr .home-link {
 }
 section hr {
   width: 50%;
-  border-radius: 20px;
+  border-radius: 15px;
   border: none;
   height: 8px;
   background-color: #E6E6E6;
