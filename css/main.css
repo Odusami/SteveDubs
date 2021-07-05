@@ -243,17 +243,19 @@ th {
 html,
 body {
   overflow-x: hidden;
+  font-family: "neuemachina";
 }
 
 body {
   background-color: #444;
+  font-family: "neuemachina";
 }
 
 main {
   background: white;
   max-width: 540px;
   margin: 0 auto;
-  padding: 0 15px;
+  padding: 30px 15px;
 }
 
 a {
@@ -273,16 +275,10 @@ h2 {
 
 h1 {
   font-size: 48px;
-  text-align: center;
 }
 
 h2 {
-  font-size: 52px;
-}
-@media (max-width: 767px) {
-  h2 {
-    font-size: 30px;
-  }
+  font-size: 24px;
 }
 
 h3 {
@@ -604,17 +600,29 @@ section.info h3 {
   outline: none !important;
 }
 
-footer p {
-  font-family: "neuemachina";
-  color: #3300CC;
-  letter-spacing: 2px;
+footer {
+  margin: 50px 0 20px;
+  display: flex;
+  padding: 0 15px;
+  justify-content: space-between;
 }
-footer a {
-  font-family: "neuemachina";
-  color: #3300CC;
+footer p {
+  color: #321acc;
+  font-size: 16px;
   letter-spacing: 2px;
-  font-weight: 700;
+  line-height: 0;
+  margin-bottom: 0;
+}
+footer p a {
+  color: #321acc;
+}
+footer p a:hover {
+  color: #321acc;
+}
+footer p:nth-child(2) {
+  font-weight: bold;
   font-size: 24px;
+  letter-spacing: 6px;
 }
 
 /*# sourceMappingURL=main.css.map */

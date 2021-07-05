@@ -18,3 +18,143 @@
 *{
   outline: none !important;
 }
+
+/////////////////////////////
+
+
+
+.readicon-lg{
+  width: 24% !important;
+
+}
+.book-banner{
+  position: relative;
+}
+.card-w-text{
+  position: absolute;
+  top: 10px;
+  left: 30px;
+  margin: 0 !important;
+  color: $white;
+  font-size: 31.5px;
+  font-weight: 300;
+
+  @media only screen and (max-width: 523px) {
+    font-size: 27.5px;
+
+
+  }
+  @media only screen and (max-width: 457px) {
+    font-size: 23.5px;
+
+  }
+  @media only screen and (max-width: 391px) {
+    font-size: 19px;
+
+  }
+  @media only screen and (max-width: 341px) {
+    font-size: 16px;
+
+
+  }
+  @media only screen and (max-width: 280px) {
+    font-size: 13.5px;
+  }
+}
+.d-brand{
+  position: absolute;
+  bottom: 15px;
+  left: 30px;
+  margin: 0 !important;
+  color: $white;
+  font-size: 19px;
+  font-weight: 600;
+  @media only screen and (max-width: 523px) {
+    font-size: 17px;
+
+
+  }
+  @media only screen and (max-width: 457px) {
+    font-size: 14.5px;
+
+  }
+  @media only screen and (max-width: 391px) {
+    font-size: 11px;
+
+  }
+  @media only screen and (max-width: 341px) {
+    font-size: 9.5px;
+
+
+  }
+  @media only screen and (max-width: 280px) {
+    font-size: 8px;
+  }
+}
+.sub-name{
+  font-weight: 100;
+}
+.b-text{
+  color: $blue;
+  font-size: 31px;
+  font-weight: 400;
+  font-family: $ffh;
+  @media only screen and (max-width: 539px) {
+    font-size: 29px;
+
+  }
+  @media only screen and (max-width: 481px) {
+    font-size: 27px;
+
+  }
+  @media only screen and (max-width: 440px) {
+    font-size: 21px;
+  }
+  @media only screen and (max-width: 375px) {
+    font-size: 19px;
+  }
+
+  @media only screen and (max-width: 320px) {
+    font-size: 16px;
+
+  }
+  @media only screen and (max-width: 280px) {
+    font-size: 12.8px;
+  }
+}
+.text-w{
+  width: 90%;
+  //text-align: center;
+}
+.text-indent{
+  text-indent: 12px;
+}
+.hyphen{
+  word-break: break-word;
+  -webkit-hyphens: auto;
+  -moz-hyphens: auto;
+  -ms-hyphens: auto;
+  hyphens: auto;
+}
+.resp-mb{
+  margin-bottom: 40px;
+  @media only screen and (max-width: 414px) {
+    margin-bottom: 28px;
+
+  }
+  @media only screen and (max-width: 375px) {
+    margin-bottom: 15px;
+
+  }
+}
+
+// MAIN MUSE DUBS 
+.mus-dubs {
+  
+  background: url(../img/musedubs-logo.svg) no-repeat ;
+    background-position-x: -4%;
+    background-position-y: -30%;
+
+}
+
+

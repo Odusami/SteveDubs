@@ -1,15 +1,28 @@
 footer{
-    p {
-        font-family: $ffb;
-        color: #3300CC;
-        letter-spacing: 2px;
+  margin: 50px 0 20px;
+  display: flex;
+  padding: 0 15px;
+  justify-content: space-between;
+
+  p{
+    color: $blue;
+    font-size: 16px;
+    letter-spacing: 2px;
+    line-height: 0;
+    margin-bottom: 0;
+
+    a{
+      color: $blue;
+
+      &:hover{
+        color: $blue;
+      }
     }
 
-    a {
-        font-family: $ffb;
-        color: #3300CC;
-        letter-spacing: 2px;
-        font-weight: 700;
-        font-size: 24px;
+    &:nth-child(2){
+      font-weight: bold;
+      font-size: 24px;
+      letter-spacing: 6px;
     }
+  }
 }
