@@ -13,6 +13,12 @@ section {
         height: 80px;
         left: 15px;
         bottom: 135px;
+
+        @media (max-width: 420px) {
+          height: 54px;
+          left: 10px;
+          bottom: 100px;
+        }
       }
 
       .r-link {
@@ -25,6 +31,10 @@ section {
         font-weight: 500;
         color: white;
         line-height: 1;
+
+        @media (max-width: 420px) {
+          font-size: 18px;
+        }
       }
     }
 
@@ -36,6 +46,12 @@ section {
         height: 80px;
         right: 15px;
         bottom: 135px;
+
+        @media (max-width: 420px) {
+          height: 54px;
+          right: 10px;
+          bottom: 100px;
+        }
       }
 
       .a-link {
@@ -48,6 +64,10 @@ section {
         font-weight: 500;
         color: white;
         line-height: 1;
+
+        @media (max-width: 420px) {
+          font-size: 18px;
+        }
       }
     }
   }
@@ -62,12 +82,21 @@ section {
         height: 80px;
         left: 18px;
         top: 15px;
+
+        @media (max-width: 420px) {
+          height: 54px;
+          left: 12px;
+        }
       }
 
       div.text {
         position: absolute;
         bottom: 20px;
         margin-left: 16px;
+
+        @media (max-width: 420px) {
+          margin-left: 12px;
+        }
 
         p {
           color: #010864;
@@ -80,6 +109,10 @@ section {
             line-height: 0.8;
             color: white;
             width: 68%;
+
+            @media (max-width: 420px) {
+              font-size: 42px;
+            }
           }
 
           p {
@@ -110,6 +143,12 @@ section {
         width: 64px;
         left: 18px;
         top: 15px;
+
+        @media (max-width: 420px) {
+          width: 50px;
+          left: 10px;
+          top: 10px;
+        }
       }
 
       .bt-text {
@@ -123,6 +162,11 @@ section {
         line-height: .8;
         letter-spacing: 8px;
         right: 40px;
+
+        @media (max-width: 420px) {
+          right: 20px;
+          font-size: 18px;
+        }
       }
     }
   }
@@ -135,6 +179,11 @@ section {
       margin-top: 30px;
       font-size: 30px;
       color: $blue;
+
+      @media (max-width: 420px) {
+        font-size: 21px;
+        margin-top: 64px;
+      }
     }
 
     .grey-line {
@@ -151,6 +200,10 @@ section {
       font-size: 18px;
       padding-left: 10px;
       line-height: 1.4;
+
+      @media (max-width: 420px) {
+        font-size: 14px;
+      }
     }
   }
 
@@ -162,6 +215,12 @@ section {
       position: absolute;
       right: 30px;
       top: 20px;
+
+      @media (max-width: 420px) {
+        right: 20px;
+        top: 15px;
+        height: 30px;
+      }
     }
   }
 
@@ -177,6 +236,12 @@ section {
         height: 80px;
         left: 18px;
         top: 20px;
+
+        @media (max-width: 420px) {
+          height: 54px;
+          left: 15px;
+          top: 15px;
+        }
       }
 
       .p-link {
@@ -189,6 +254,11 @@ section {
         line-height: .8;
         font-size: 18px;
         color: white;
+
+        @media (max-width: 420px) {
+          top: 80px;
+          left: 50px;
+        }
       }
 
       .p-text1 {
@@ -196,6 +266,12 @@ section {
         top: 350px;
         left: 18px;
         color: $blue;
+
+        @media (max-width: 420px) {
+          top: auto;
+          left: 10px;
+          bottom: 60px;
+        }
 
         span {
           font-weight: bold;
@@ -209,6 +285,13 @@ section {
         font-size: 54px;
         line-height: .8;
         color: white;
+
+        @media (max-width: 420px) {
+          top: auto;
+          left: 10px;
+          font-size: 40px;
+          bottom: 0;
+        }
       }
     }
   }
@@ -221,6 +304,12 @@ section {
       position: absolute;
       right: 30px;
       top: 20px;
+
+      @media (max-width: 420px) {
+        height: 30px;
+        right: 20px;
+        top: 15px;
+      }
     }
   }
 
@@ -233,9 +322,21 @@ section {
       right: 30px;
       top: 20px;
 
+      @media (max-width: 420px) {
+        height: 30px;
+        right: 20px;
+        top: 15px;
+      }
+
       &.left {
         right: auto;
         left: 30px;
+
+        @media (max-width: 420px) {
+          height: 30px;
+          left: 20px;
+          top: 15px;
+        }
       }
     }
   }
@@ -251,9 +352,18 @@ section {
       height: 100%;
       overflow: hidden;
 
+      @media (max-width: 420px) {
+        padding: 10px;
+      }
+
       .logo {
         position: absolute;
         top: 20px;
+
+        @media (max-width: 420px) {
+          top: 10px;
+          left: 10px;
+        }
       }
 
       h2 {
@@ -261,6 +371,10 @@ section {
         font-size: 32px;
         line-height: 1;
         margin: 120px 0 60px;
+
+        @media (max-width: 420px) {
+          font-size: 24px;
+        }
       }
 
       &.left {
@@ -269,6 +383,12 @@ section {
 
         .logo {
           left: 20px;
+
+          @media (max-width: 420px) {
+            left: 10px;
+            top: 10px;
+            height: 36px;
+          }
         }
 
         h2 {
@@ -279,7 +399,13 @@ section {
           position: absolute;
           bottom: 11px;
           left: -3px;
-          scale: 1.12;
+          transform: scale(1.12);
+
+          @media (max-width: 420px) {
+            left: -5px;
+            bottom: 0;
+            transform: scale(1.2);
+          }
         }
       }
 
@@ -288,6 +414,13 @@ section {
 
         .logo {
           right: 20px;
+
+          @media (max-width: 420px) {
+            top: 10px;
+            right: 10px;
+            left: auto;
+            height: 40px;
+          }
         }
 
         h2 {
@@ -308,6 +441,10 @@ section {
       position: relative;
       border-radius: 15px;
 
+      @media (max-width: 420px) {
+        height: 165px;
+      }
+
       h2 {
         text-align: center;
         font-weight: 500;
@@ -315,6 +452,11 @@ section {
         letter-spacing: 8px;
         line-height: .9;
         color: $blue;
+
+        @media (max-width: 420px) {
+          font-size: 18px;
+          letter-spacing: 5px;
+        }
       }
 
       .icon {
@@ -322,6 +464,12 @@ section {
         top: 20px;
         height: 32px;
         left: 20px;
+
+        @media (max-width: 420px) {
+          top: 10px;
+          left: 10px;
+          height: 28px;
+        }
       }
 
       &.left {
@@ -335,6 +483,10 @@ section {
         .icon {
           left: auto;
           right: 20px;
+
+          @media (max-width: 420px) {
+            right: 10px;
+          }
         }
       }
     }
@@ -348,6 +500,10 @@ section {
       color: $blue;
       font-size: 30px;
       line-height: 1;
+
+      @media (max-width: 420px) {
+        font-size: 20px;
+      }
     }
 
     .globe {
@@ -355,6 +511,12 @@ section {
       top: -40px;
       right: 10px;
       height: 70px;
+
+      @media (max-width: 420px) {
+        top: -32px;
+        right: 30px;
+        height: 50px;
+      }
     }
   }
 
@@ -816,7 +978,7 @@ section {
 
       &:first-child{
         font-size: 32px;
-        
+
       }
     }
   }

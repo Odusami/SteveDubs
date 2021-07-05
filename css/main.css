@@ -253,6 +253,11 @@ main {
   margin: 0 auto;
   padding: 30px 15px;
 }
+@media (max-width: 375px) {
+  main {
+    padding: 30px 0;
+  }
+}
 
 a {
   color: #1A1A1A;
@@ -308,6 +313,13 @@ section.head .read .r-icon {
   left: 15px;
   bottom: 135px;
 }
+@media (max-width: 420px) {
+  section.head .read .r-icon {
+    height: 54px;
+    left: 10px;
+    bottom: 100px;
+  }
+}
 section.head .read .r-link {
   position: absolute;
   top: 50%;
@@ -319,6 +331,11 @@ section.head .read .r-link {
   color: white;
   line-height: 1;
 }
+@media (max-width: 420px) {
+  section.head .read .r-link {
+    font-size: 18px;
+  }
+}
 section.head .about {
   position: relative;
 }
@@ -327,6 +344,13 @@ section.head .about .a-icon {
   height: 80px;
   right: 15px;
   bottom: 135px;
+}
+@media (max-width: 420px) {
+  section.head .about .a-icon {
+    height: 54px;
+    right: 10px;
+    bottom: 100px;
+  }
 }
 section.head .about .a-link {
   position: absolute;
@@ -339,6 +363,11 @@ section.head .about .a-link {
   color: white;
   line-height: 1;
 }
+@media (max-width: 420px) {
+  section.head .about .a-link {
+    font-size: 18px;
+  }
+}
 section.glo-sec .global {
   position: relative;
   margin-top: 30px;
@@ -349,10 +378,21 @@ section.glo-sec .global .g-icon {
   left: 18px;
   top: 15px;
 }
+@media (max-width: 420px) {
+  section.glo-sec .global .g-icon {
+    height: 54px;
+    left: 12px;
+  }
+}
 section.glo-sec .global div.text {
   position: absolute;
   bottom: 20px;
   margin-left: 16px;
+}
+@media (max-width: 420px) {
+  section.glo-sec .global div.text {
+    margin-left: 12px;
+  }
 }
 section.glo-sec .global div.text p {
   color: #010864;
@@ -363,6 +403,11 @@ section.glo-sec .global div.text div h2 {
   line-height: 0.8;
   color: white;
   width: 68%;
+}
+@media (max-width: 420px) {
+  section.glo-sec .global div.text div h2 {
+    font-size: 42px;
+  }
 }
 section.glo-sec .global div.text div p {
   display: flex;
@@ -387,6 +432,13 @@ section.bt-sec .b-tenets .bt-icon {
   left: 18px;
   top: 15px;
 }
+@media (max-width: 420px) {
+  section.bt-sec .b-tenets .bt-icon {
+    width: 50px;
+    left: 10px;
+    top: 10px;
+  }
+}
 section.bt-sec .b-tenets .bt-text {
   position: absolute;
   top: 50%;
@@ -399,6 +451,12 @@ section.bt-sec .b-tenets .bt-text {
   letter-spacing: 8px;
   right: 40px;
 }
+@media (max-width: 420px) {
+  section.bt-sec .b-tenets .bt-text {
+    right: 20px;
+    font-size: 18px;
+  }
+}
 section.brands-sec {
   margin-top: 40px;
   padding: 0 20px;
@@ -407,6 +465,12 @@ section.brands-sec h2 {
   margin-top: 30px;
   font-size: 30px;
   color: #321acc;
+}
+@media (max-width: 420px) {
+  section.brands-sec h2 {
+    font-size: 21px;
+    margin-top: 64px;
+  }
 }
 section.brands-sec .grey-line {
   height: 7px;
@@ -422,6 +486,11 @@ section.brands-sec p {
   padding-left: 10px;
   line-height: 1.4;
 }
+@media (max-width: 420px) {
+  section.brands-sec p {
+    font-size: 14px;
+  }
+}
 section.betheo {
   position: relative;
   margin-top: 20px;
@@ -430,6 +499,13 @@ section.betheo .p-icon {
   position: absolute;
   right: 30px;
   top: 20px;
+}
+@media (max-width: 420px) {
+  section.betheo .p-icon {
+    right: 20px;
+    top: 15px;
+    height: 30px;
+  }
 }
 section.poof-sec {
   margin-top: 30px;
@@ -444,6 +520,13 @@ section.poof-sec .content .p-icon {
   left: 18px;
   top: 20px;
 }
+@media (max-width: 420px) {
+  section.poof-sec .content .p-icon {
+    height: 54px;
+    left: 15px;
+    top: 15px;
+  }
+}
 section.poof-sec .content .p-link {
   position: absolute;
   top: 120px;
@@ -455,11 +538,24 @@ section.poof-sec .content .p-link {
   font-size: 18px;
   color: white;
 }
+@media (max-width: 420px) {
+  section.poof-sec .content .p-link {
+    top: 80px;
+    left: 50px;
+  }
+}
 section.poof-sec .content .p-text1 {
   position: absolute;
   top: 350px;
   left: 18px;
   color: #321acc;
+}
+@media (max-width: 420px) {
+  section.poof-sec .content .p-text1 {
+    top: auto;
+    left: 10px;
+    bottom: 60px;
+  }
 }
 section.poof-sec .content .p-text1 span {
   font-weight: bold;
@@ -472,6 +568,14 @@ section.poof-sec .content .p-text2 {
   line-height: 0.8;
   color: white;
 }
+@media (max-width: 420px) {
+  section.poof-sec .content .p-text2 {
+    top: auto;
+    left: 10px;
+    font-size: 40px;
+    bottom: 0;
+  }
+}
 section.icons {
   margin-top: 30px;
   position: relative;
@@ -480,6 +584,13 @@ section.icons .p-icon {
   position: absolute;
   right: 30px;
   top: 20px;
+}
+@media (max-width: 420px) {
+  section.icons .p-icon {
+    height: 30px;
+    right: 20px;
+    top: 15px;
+  }
 }
 section.castles-ncdc {
   position: relative;
@@ -490,9 +601,23 @@ section.castles-ncdc .p-icon {
   right: 30px;
   top: 20px;
 }
+@media (max-width: 420px) {
+  section.castles-ncdc .p-icon {
+    height: 30px;
+    right: 20px;
+    top: 15px;
+  }
+}
 section.castles-ncdc .p-icon.left {
   right: auto;
   left: 30px;
+}
+@media (max-width: 420px) {
+  section.castles-ncdc .p-icon.left {
+    height: 30px;
+    left: 20px;
+    top: 15px;
+  }
 }
 section.piner-bijou {
   margin-top: 30px;
@@ -505,15 +630,31 @@ section.piner-bijou .content {
   height: 100%;
   overflow: hidden;
 }
+@media (max-width: 420px) {
+  section.piner-bijou .content {
+    padding: 10px;
+  }
+}
 section.piner-bijou .content .logo {
   position: absolute;
   top: 20px;
+}
+@media (max-width: 420px) {
+  section.piner-bijou .content .logo {
+    top: 10px;
+    left: 10px;
+  }
 }
 section.piner-bijou .content h2 {
   font-weight: normal;
   font-size: 32px;
   line-height: 1;
   margin: 120px 0 60px;
+}
+@media (max-width: 420px) {
+  section.piner-bijou .content h2 {
+    font-size: 24px;
+  }
 }
 section.piner-bijou .content.left {
   background: #321acc;
@@ -522,6 +663,13 @@ section.piner-bijou .content.left {
 section.piner-bijou .content.left .logo {
   left: 20px;
 }
+@media (max-width: 420px) {
+  section.piner-bijou .content.left .logo {
+    left: 10px;
+    top: 10px;
+    height: 36px;
+  }
+}
 section.piner-bijou .content.left h2 {
   color: white;
 }
@@ -529,13 +677,28 @@ section.piner-bijou .content.left img.banner {
   position: absolute;
   bottom: 11px;
   left: -3px;
-  scale: 1.12;
+  transform: scale(1.12);
+}
+@media (max-width: 420px) {
+  section.piner-bijou .content.left img.banner {
+    left: -5px;
+    bottom: 0;
+    transform: scale(1.2);
+  }
 }
 section.piner-bijou .content.right {
   border: 2px solid #321acc;
 }
 section.piner-bijou .content.right .logo {
   right: 20px;
+}
+@media (max-width: 420px) {
+  section.piner-bijou .content.right .logo {
+    top: 10px;
+    right: 10px;
+    left: auto;
+    height: 40px;
+  }
 }
 section.piner-bijou .content.right h2 {
   color: #321acc;
@@ -551,6 +714,11 @@ section.write-design .content {
   position: relative;
   border-radius: 15px;
 }
+@media (max-width: 420px) {
+  section.write-design .content {
+    height: 165px;
+  }
+}
 section.write-design .content h2 {
   text-align: center;
   font-weight: 500;
@@ -559,11 +727,24 @@ section.write-design .content h2 {
   line-height: 0.9;
   color: #321acc;
 }
+@media (max-width: 420px) {
+  section.write-design .content h2 {
+    font-size: 18px;
+    letter-spacing: 5px;
+  }
+}
 section.write-design .content .icon {
   position: absolute;
   top: 20px;
   height: 32px;
   left: 20px;
+}
+@media (max-width: 420px) {
+  section.write-design .content .icon {
+    top: 10px;
+    left: 10px;
+    height: 28px;
+  }
 }
 section.write-design .content.left {
   box-shadow: 0px 0px 10px 5px rgba(68, 68, 68, 0.1);
@@ -576,6 +757,11 @@ section.write-design .content.right .icon {
   left: auto;
   right: 20px;
 }
+@media (max-width: 420px) {
+  section.write-design .content.right .icon {
+    right: 10px;
+  }
+}
 section.belief {
   margin-top: 75px;
   position: relative;
@@ -585,11 +771,23 @@ section.belief p {
   font-size: 30px;
   line-height: 1;
 }
+@media (max-width: 420px) {
+  section.belief p {
+    font-size: 20px;
+  }
+}
 section.belief .globe {
   position: absolute;
   top: -40px;
   right: 10px;
   height: 70px;
+}
+@media (max-width: 420px) {
+  section.belief .globe {
+    top: -32px;
+    right: 30px;
+    height: 50px;
+  }
 }
 section.about-pic {
   margin-top: 30px;
@@ -1011,6 +1209,11 @@ footer p {
   line-height: 0;
   margin-bottom: 0;
 }
+@media (max-width: 420px) {
+  footer p {
+    font-size: 12px;
+  }
+}
 footer p a {
   color: #321acc;
 }
@@ -1021,6 +1224,11 @@ footer p:nth-child(2) {
   font-weight: bold;
   font-size: 24px;
   letter-spacing: 6px;
+}
+@media (max-width: 420px) {
+  footer p:nth-child(2) {
+    font-size: 18px;
+  }
 }
 
 /*# sourceMappingURL=main.css.map */
