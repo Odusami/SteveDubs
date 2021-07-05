@@ -904,6 +904,58 @@ section.poof-form form div input[type=submit] {
 section.share-poster {
   margin-top: 40px;
 }
+section.poof-bottom {
+  margin-top: 50px;
+  color: #321acc;
+}
+section.poof-bottom p {
+  font-size: 28px;
+  line-height: 1;
+}
+section.atomic-head .logo {
+  height: 100px;
+}
+section.atomic-intro {
+  margin-top: 50px;
+}
+section.atomic-intro .content {
+  padding: 0 20px;
+}
+section.atomic-intro h1 {
+  color: #321acc;
+  font-size: 60px;
+  line-height: 0.8;
+  margin: 0;
+}
+section.atomic-intro p {
+  color: #321acc;
+  font-size: 20px;
+  line-height: 1.2;
+}
+section.atomic-banner {
+  position: relative;
+  margin-top: 30px;
+}
+section.atomic-banner .content {
+  position: absolute;
+  height: 100%;
+  padding: 20px;
+  top: 0;
+}
+section.atomic-banner .content h2, section.atomic-banner .content p {
+  color: white;
+  margin: 0;
+}
+section.atomic-banner .content h2 {
+  font-weight: normal;
+  font-size: 32px;
+}
+section.atomic-text p {
+  color: #321acc;
+}
+section.atomic-text p:first-child {
+  font-size: 32px;
+}
 section.footr {
   color: #321acc;
   padding: 10px 0;
@@ -944,155 +996,6 @@ section .bntab .home-link {
 
 * {
   outline: none !important;
-}
-
-.readicon-lg {
-  width: 24% !important;
-}
-
-.book-banner {
-  position: relative;
-}
-
-.card-w-text {
-  position: absolute;
-  top: 10px;
-  left: 30px;
-  margin: 0 !important;
-  color: #ffffff;
-  font-size: 31.5px;
-  font-weight: 300;
-}
-@media only screen and (max-width: 523px) {
-  .card-w-text {
-    font-size: 27.5px;
-  }
-}
-@media only screen and (max-width: 457px) {
-  .card-w-text {
-    font-size: 23.5px;
-  }
-}
-@media only screen and (max-width: 391px) {
-  .card-w-text {
-    font-size: 19px;
-  }
-}
-@media only screen and (max-width: 341px) {
-  .card-w-text {
-    font-size: 16px;
-  }
-}
-@media only screen and (max-width: 280px) {
-  .card-w-text {
-    font-size: 13.5px;
-  }
-}
-
-.d-brand {
-  position: absolute;
-  bottom: 15px;
-  left: 30px;
-  margin: 0 !important;
-  color: #ffffff;
-  font-size: 19px;
-  font-weight: 600;
-}
-@media only screen and (max-width: 523px) {
-  .d-brand {
-    font-size: 17px;
-  }
-}
-@media only screen and (max-width: 457px) {
-  .d-brand {
-    font-size: 14.5px;
-  }
-}
-@media only screen and (max-width: 391px) {
-  .d-brand {
-    font-size: 11px;
-  }
-}
-@media only screen and (max-width: 341px) {
-  .d-brand {
-    font-size: 9.5px;
-  }
-}
-@media only screen and (max-width: 280px) {
-  .d-brand {
-    font-size: 8px;
-  }
-}
-
-.sub-name {
-  font-weight: 100;
-}
-
-.b-text {
-  color: #321acc;
-  font-size: 31px;
-  font-weight: 400;
-  font-family: "neuemachina";
-}
-@media only screen and (max-width: 539px) {
-  .b-text {
-    font-size: 29px;
-  }
-}
-@media only screen and (max-width: 481px) {
-  .b-text {
-    font-size: 27px;
-  }
-}
-@media only screen and (max-width: 440px) {
-  .b-text {
-    font-size: 21px;
-  }
-}
-@media only screen and (max-width: 375px) {
-  .b-text {
-    font-size: 19px;
-  }
-}
-@media only screen and (max-width: 320px) {
-  .b-text {
-    font-size: 16px;
-  }
-}
-@media only screen and (max-width: 280px) {
-  .b-text {
-    font-size: 12.8px;
-  }
-}
-
-.text-w {
-  width: 90%;
-}
-
-.text-indent {
-  text-indent: 12px;
-}
-
-.hyphen {
-  word-break: break-word;
-  -webkit-hyphens: auto;
-  -moz-hyphens: auto;
-  -ms-hyphens: auto;
-  hyphens: auto;
-}
-
-.resp-mb {
-  margin-bottom: 40px;
-}
-@media only screen and (max-width: 414px) {
-  .resp-mb {
-    margin-bottom: 28px;
-  }
-}
-@media only screen and (max-width: 375px) {
-  .resp-mb {
-    margin-bottom: 15px;
-  }
 }
 
 footer {

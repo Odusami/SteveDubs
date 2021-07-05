@@ -751,6 +751,76 @@ section {
     margin-top: 40px;
   }
 
+  &.poof-bottom{
+    margin-top: 50px;
+    color: $blue;
+
+    p{
+      font-size: 28px;
+      line-height: 1;
+    }
+  }
+
+  &.atomic-head{
+    .logo{
+      height: 100px;
+    }
+  }
+
+  &.atomic-intro{
+    margin-top: 50px;
+
+    .content{
+      padding: 0 20px;
+    }
+
+    h1{
+      color: $blue;
+      font-size: 60px;
+      line-height: .8;
+      margin: 0;
+    }
+
+    p{
+      color: $blue;
+      font-size: 20px;
+      line-height: 1.2;
+    }
+  }
+
+  &.atomic-banner{
+    position: relative;
+    margin-top: 30px;
+
+    .content{
+      position: absolute;
+      height: 100%;
+      padding: 20px;
+      top: 0;
+
+      h2, p{
+        color: white;
+        margin: 0;
+      }
+
+      h2{
+        font-weight: normal;
+        font-size: 32px;
+      }
+    }
+  }
+
+  &.atomic-text{
+    p{
+      color: $blue;
+
+      &:first-child{
+        font-size: 32px;
+        
+      }
+    }
+  }
+
   &.footr {
     color: $blue;
     padding: 10px 0;
