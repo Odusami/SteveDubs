@@ -1,0 +1,545 @@
+@font-face {
+  font-family: "NeueMachina";
+  src: url(../fonts/NeueMachina-Regular.otf) format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: "NeueMachina";
+  src: url(../fonts/NeueMachina-Ultrabold.otf) format("truetype");
+  font-weight: 500;
+  font-style: bold;
+}
+@font-face {
+  font-family: "Quicksand-Bold";
+  src: url(../../fonts/Quicksand-Bold.otf) format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+.mb-top {
+  margin-top: -70px;
+}
+
+html {
+  font-family: sans-serif;
+  -ms-text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+h1,
+hgroup,
+main,
+nav,
+section,
+summary {
+  display: block;
+}
+
+audio,
+canvas,
+progress,
+video {
+  display: inline-block;
+  vertical-align: baseline;
+}
+
+audio:not([controls]) {
+  display: none;
+  height: 0;
+}
+
+[hidden],
+template {
+  display: none;
+}
+
+a {
+  background: transparent;
+}
+
+a:active,
+a:hover {
+  outline: 0;
+}
+
+abbr[title] {
+  border-bottom: 1px dotted;
+}
+
+b,
+strong {
+  font-weight: bold;
+}
+
+dfn {
+  font-style: italic;
+}
+
+h1 {
+  font-size: 2em;
+  margin: 0.67em 0;
+}
+
+mark {
+  background: #ff0;
+  color: #000;
+}
+
+small {
+  font-size: 80%;
+}
+
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sup {
+  top: -0.5em;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+img {
+  border: 0;
+}
+
+svg:not(:root) {
+  overflow: hidden;
+}
+
+figure {
+  margin: 1em 40px;
+}
+
+hr {
+  -moz-box-sizing: content-box;
+  box-sizing: content-box;
+  height: 0;
+}
+
+pre {
+  overflow: auto;
+}
+
+code,
+kbd,
+pre,
+samp {
+  font-family: monospace, monospace;
+  font-size: 1em;
+}
+
+button,
+input,
+optgroup,
+select,
+textarea {
+  color: inherit;
+  font: inherit;
+  margin: 0;
+}
+
+button {
+  overflow: visible;
+}
+
+button,
+select {
+  text-transform: none;
+}
+
+button,
+html input[type=button],
+input[type=reset],
+input[type=submit] {
+  -webkit-appearance: button;
+  cursor: pointer;
+}
+
+button[disabled],
+html input[disabled] {
+  cursor: default;
+}
+
+button::-moz-focus-inner,
+input::-moz-focus-inner {
+  border: 0;
+  padding: 0;
+}
+
+input {
+  line-height: normal;
+}
+
+* input[type=checkbox],
+input[type=radio] {
+  box-sizing: border-box;
+  padding: 0;
+}
+
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+  height: auto;
+}
+
+input[type=search] {
+  -webkit-appearance: textfield;
+  -moz-box-sizing: content-box;
+  -webkit-box-sizing: content-box;
+  box-sizing: content-box;
+}
+
+input[type=search]::-webkit-search-cancel-button,
+input[type=search]::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+fieldset {
+  border: 1px solid #c0c0c0;
+  margin: 0 2px;
+  padding: 0.35em 0.625em 0.75em;
+}
+
+legend {
+  border: 0;
+  padding: 0;
+}
+
+textarea {
+  overflow: auto;
+}
+
+optgroup {
+  font-weight: bold;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+td,
+th {
+  padding: 0;
+}
+
+html,
+body {
+  overflow-x: hidden;
+}
+
+body {
+  background-color: #444;
+}
+
+main {
+  background: white;
+  max-width: 540px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+a {
+  color: #1A1A1A;
+  text-decoration: none;
+  cursor: pointer;
+}
+a:hover {
+  color: #97040C;
+  text-decoration: none;
+}
+
+h2 {
+  font-family: "neuemachina";
+  font-weight: bold;
+}
+
+h1 {
+  font-size: 48px;
+  text-align: center;
+}
+
+h2 {
+  font-size: 52px;
+}
+@media (max-width: 767px) {
+  h2 {
+    font-size: 30px;
+  }
+}
+
+h3 {
+  font-size: 36px;
+}
+
+h4 {
+  font-size: 22px;
+}
+@media (max-width: 767px) {
+  h4 {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+}
+
+h5 {
+  font-size: 18px;
+}
+
+section.head .read {
+  position: relative;
+  top: 5%;
+}
+section.head .read .r-icon {
+  position: absolute;
+  width: 16%;
+  left: 4%;
+  top: 6%;
+}
+section.head .read .r-link {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  letter-spacing: 18px;
+  text-decoration: none;
+  font-family: "neuemachina";
+  font-weight: 500;
+  letter-spacing: 18px;
+}
+@media only screen and (max-width: 768px) {
+  section.head .read .r-link {
+    letter-spacing: 7px;
+  }
+}
+@media only screen and (max-width: 341px) {
+  section.head .read .r-link {
+    letter-spacing: 7px;
+  }
+}
+section.head .about {
+  position: relative;
+}
+section.head .about .a-icon {
+  position: absolute;
+  width: 20%;
+  right: 5%;
+  bottom: 32%;
+}
+section.head .about .a-link {
+  position: absolute;
+  top: 71%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  letter-spacing: 18px;
+  text-decoration: none;
+  font-family: "neuemachina";
+  font-weight: 500;
+  letter-spacing: 18px;
+}
+@media only screen and (max-width: 768px) {
+  section.head .about .a-link {
+    letter-spacing: 7px;
+  }
+}
+@media only screen and (max-width: 341px) {
+  section.head .about .a-link {
+    letter-spacing: 7px;
+  }
+}
+section.glo-sec .global {
+  position: relative;
+}
+section.glo-sec .global .g-icon {
+  position: absolute;
+  width: 16%;
+  left: 4%;
+  top: 6%;
+}
+section.glo-sec .global .g-text1 {
+  position: absolute;
+  top: 50%;
+  left: 2.8%;
+  color: #08086A;
+  font-family: "neuemachina";
+}
+section.glo-sec .global .g-text1 span {
+  font-weight: bold;
+}
+section.glo-sec .global .g-text2 {
+  position: absolute;
+  top: 77%;
+  transform: translate(2.5%, -50%);
+}
+section.glo-sec .global .g-text2 h2 {
+  line-height: 0.8;
+}
+section.glo-sec .global .g-text2 a {
+  text-decoration: none;
+  line-height: 0.8;
+  letter-spacing: 5px;
+  font-family: "neuemachina";
+}
+section.bt-sec .b-tenets {
+  position: relative;
+}
+section.bt-sec .b-tenets .bt-icon {
+  position: absolute;
+  width: 16%;
+  left: 4%;
+  top: 6%;
+}
+section.bt-sec .b-tenets .bt-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(50%, -50%);
+  font-family: "neuemachina";
+}
+section.bt-sec .b-tenets .bt-text a {
+  text-decoration: none;
+  line-height: 0.8;
+  letter-spacing: 5px;
+}
+section.brands-sec hr {
+  width: 50%;
+  border-radius: 20px;
+  border: none;
+  height: 8px;
+  background-color: #E6E6E6;
+}
+section.brands-sec .bntab {
+  position: relative;
+}
+section.brands-sec .bntab .p-icon {
+  position: absolute;
+  right: 10%;
+  top: 10%;
+}
+section.brands-sec p {
+  font-family: "neuemachina";
+}
+section.poof-sec .get {
+  position: relative;
+}
+section.poof-sec .get .p-icon {
+  position: absolute;
+  width: 16%;
+  left: 4%;
+  top: 6%;
+}
+section.poof-sec .get .p-link {
+  position: absolute;
+  top: 33%;
+  left: 33%;
+  transform: translate(-50%, -50%);
+  letter-spacing: 18px;
+  text-decoration: none;
+  font-family: "neuemachina";
+  font-weight: 500;
+  letter-spacing: 18px;
+}
+@media only screen and (max-width: 768px) {
+  section.poof-sec .get .p-link {
+    letter-spacing: 7px;
+  }
+}
+@media only screen and (max-width: 341px) {
+  section.poof-sec .get .p-link {
+    letter-spacing: 7px;
+  }
+}
+section.poof-sec .get .p-text1 {
+  position: absolute;
+  bottom: 21%;
+  left: 3.5%;
+  font-family: "neuemachina";
+}
+section.poof-sec .get .p-text1 span {
+  font-weight: bold;
+}
+section.poof-sec .get .p-text2 {
+  position: absolute;
+  bottom: 0;
+  left: 3%;
+}
+section.pic-sec .pic {
+  position: relative;
+}
+section.pic-sec .pic .p-icon {
+  position: absolute;
+  right: 10%;
+  top: 10%;
+}
+section.pin-sec {
+  font-family: "neuemachina";
+}
+section.pin-sec .purple {
+  background-color: #fff;
+  border: 3px solid #3300CC;
+  position: relative;
+  border-radius: 20px;
+}
+section.pin-sec .purple h3 {
+  font-weight: 200 !important;
+  color: #3300CC;
+}
+section.pin-sec .purple .bijou {
+  padding: 8px 120px;
+}
+section.pin-sec .blue {
+  background-color: #3300CC;
+  position: relative;
+  border-radius: 20px;
+}
+section.pin-sec .blue h3 {
+  font-weight: 200 !important;
+  color: #fff;
+}
+section.pin-sec .blue .piner {
+  padding: 20px 10px;
+}
+section.write-sec .writ {
+  position: relative;
+}
+section.write-sec .writ .w-icon {
+  position: absolute;
+}
+section.write-sec .writ .w-link {
+  position: absolute;
+}
+
+.h-100 {
+  height: 100%;
+}
+
+.bold {
+  font-weight: bold;
+}
+
+.fw-900 {
+  font-weight: 900;
+}
+
+* {
+  outline: none !important;
+}
+
+/*# sourceMappingURL=style.css.map */

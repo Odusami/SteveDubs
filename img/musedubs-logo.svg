@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW 2019 (64-Bit) -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="283.495mm" height="327.789mm" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 65364.88 75577.77"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .str0 {stroke:#E6E6E6;stroke-width:81.34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:22.9256}
+    .fil0 {fill:none}
+    .fil1 {fill:#3300CC;fill-rule:nonzero}
+   ]]>
+  </style>
+ </defs>
+ <g id="Layer_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <g id="_2529954612816">
+   <line class="fil0 str0" x1="87.98" y1="37788.9" x2="65324.21" y2= "37412.54" />
+   <line class="fil0 str0" x1="40.65" y1="75537.13" x2="33163.53" y2= "18678.07" />
+   <line class="fil0 str0" x1="135.32" y1="40.67" x2="32988.37" y2= "56297.3" />
+  </g>
+  <g id="_2529954609264">
+   <g>
+    <path class="fil1" d="M20745.33 37886.89c-119.9,0.67 -217.68,-95.96 -218.35,-215.86 -0.67,-119.9 95.96,-217.68 215.86,-218.35l2.49 434.21zm4031.33 -23.26l-4031.33 23.26 -2.49 -434.21 4031.33 -23.26 2.49 434.21zm-2.49 -434.21c119.9,-0.67 217.68,95.96 218.35,215.86 0.67,119.9 -95.96,217.68 -215.86,218.35l-2.49 -434.21z"/>
+   </g>
+   <g>
+    <path class="fil1" d="M20928.74 40111.76c-60.34,103.59 -193.29,138.64 -296.88,78.3 -103.59,-60.34 -138.64,-193.29 -78.3,-296.88l375.18 218.58zm2046.87 -3513.66l-2046.87 3513.66 -375.18 -218.58 2046.87 -3513.66 375.18 218.58zm-375.18 -218.58c60.34,-103.59 193.29,-138.64 296.88,-78.3 103.59,60.34 138.64,193.29 78.3,296.88l-375.18 -218.58z"/>
+   </g>
+   <g>
+    <path class="fil1" d="M20559.53 35446.6c-60.46,-103.53 -25.55,-236.52 77.98,-296.97 103.53,-60.46 236.52,-25.55 296.97,77.98l-374.95 218.99zm2030.18 3476.44l-2030.18 -3476.44 374.95 -218.99 2030.18 3476.44 -374.95 218.99zm374.95 -218.99c60.46,103.53 25.55,236.52 -77.98,296.97 -103.53,60.46 -236.52,25.55 -296.97,-77.98l374.95 -218.99z"/>
+   </g>
+  </g>
+ </g>
+</svg>
